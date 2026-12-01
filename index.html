@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Sunday Soap Opera Gazette - Vol. 16, Issue 11</title>
+    <title>The Sunday Soap Opera Gazette - Vol. 16, Issue 12</title>
     <style>
         :root {
             --primary-dark: #1f1913;
@@ -151,19 +151,31 @@
             line-height: 1.4;
         }
 
-        /* Editorial Box */
-        .editorial-box {
+        /* Leak & Investigative Box */
+        .leak-box {
             background-color: var(--paper-box);
             border: 2px solid var(--border-color);
             padding: 18px 20px;
-            margin: 22px 0;
-            box-shadow: inset 0 0 25px rgba(120, 95, 60, 0.18);
+            margin: 20px 0;
+            box-shadow: inset 0 0 28px rgba(120, 95, 60, 0.22);
         }
 
-        .editorial-box h2 {
+        .leak-box h2 {
             font-size: 1.25rem;
-            border-bottom: 1px solid var(--border-color);
+            color: var(--accent-red);
+            border-bottom: 2px solid var(--border-color);
             margin-bottom: 10px;
+        }
+
+        .leak-quote {
+            border-left: 3px solid var(--accent-red);
+            padding-left: 12px;
+            margin: 10px 0;
+            font-style: italic;
+            color: #2c2218;
+            background: rgba(255, 250, 240, 0.28);
+            padding-top: 6px;
+            padding-bottom: 6px;
         }
 
         /* Custom Grade Badges */
@@ -221,7 +233,7 @@
             margin-top: 8px;
         }
 
-        /* Standings Box */
+        /* Standings & Sidebar Boxes */
         .standings-box {
             background-color: var(--paper-box);
             border: 1px solid #7d6d58;
@@ -249,6 +261,36 @@
             border-bottom: 1px dotted #9e8d74;
             display: flex;
             justify-content: space-between;
+        }
+
+        .roast-box {
+            background-color: var(--paper-box);
+            border: 2px solid var(--border-color);
+            padding: 15px;
+            margin-bottom: 20px;
+            box-shadow: inset 0 0 24px rgba(120, 95, 60, 0.22);
+        }
+
+        .roast-box h3 {
+            margin-top: 0;
+            text-align: center;
+            text-transform: uppercase;
+            font-size: 1rem;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 6px;
+            color: var(--accent-red);
+        }
+
+        .roast-box p {
+            font-size: 0.85rem;
+            line-height: 1.5;
+            text-align: left;
+            margin-bottom: 10px;
+        }
+
+        .roast-box ul {
+            font-size: 0.82rem;
+            margin: 6px 0 8px 16px;
         }
 
         .cutoff {
@@ -288,26 +330,26 @@
 
 <div class="newspaper-container">
 
-    <!-- ISSUE VOLUME 16, ISSUE 11 -->
-    <div id="issue-vol16-11" class="gazette-issue">
+    <!-- ISSUE VOLUME 16, ISSUE 12 -->
+    <div id="issue-vol16-12" class="gazette-issue">
         
         <!-- Masthead -->
         <div class="masthead">
             <h1 class="newspaper-title">The Sunday Soap Opera Gazette</h1>
-            <div class="tagline">"All the drama, stats, and heartbreak that fit to print."</div>
+            <div class="tagline">"All the drama, stats, and front-office malpractice that fit to print."</div>
         </div>
 
         <div class="edition-bar">
-            <span>Vol. 16 — Issue 11</span>
-            <span>Week 11 Recap & Week 12 Previews</span>
-            <span>November 2026</span>
+            <span>Vol. 16 — Issue 12</span>
+            <span>Week 12 Recap & Week 13 Previews</span>
+            <span>December 2026</span>
         </div>
 
         <!-- Main Headline & Byline -->
-        <h1 class="lead-headline">WHITE BRONCO DETONATES JOSH ALMIGHTY IN 70-POINT EAST EXECUTION; THE PAIN TRAIN LEAPFROGS RUN CMC IN WEST SEEDING; BI-MANAGERS RAID THREE DOTS FOR CHASE BROWN!</h1>
-        <span class="byline">By Barry Lee Competent | League Beat Writer & Chief Front Office Investigator</span>
+        <h1 class="lead-headline">LEAKED FRIDAY TEXTS BACKFIRE IN SPECTACULAR FASHION AS MAC JONES AND WHITE BRONCO FLATTEN CLENCH TUXEDOS; WHOPPER DROPS 184; RUN CMC SURVIVES BY ONE POINT!</h1>
+        <span class="byline">By Barry Lee Competent | Chief Investigative Correspondent, Pullet Surprise Winner & Accredited Clench Tuxedos Grief Counselor</span>
 
-        <p>Stop the presses, lock the cabin doors, and strap on your crash helmets! Week 11 in The Sunday Soap Opera featured a 70.45-point East division beatdown that rattled the fillings out of Josh Almighty's teeth, a West playoff-seeding power move by The Pain Train, a feline-on-Steeltown hairball fight where both teams forgot how to play football, and a pre-kickoff trade raid by the Bi-Managers at Clench Tuxedos.</p>
+        <p>Hold onto your fedoras, hide the sharp objects from the Clench Tuxedos war room, and encrypt your group chats! Week 12 in The Sunday Soap Opera delivered a 45.40-point poetic-justice beatdown after leaked Friday night text messages caught an anonymous Bi-Manager mocking White Bronco's emergency waiver pickup of Mac Jones, a 184.30-point nuclear warhead from Whopper Wentzday, a one-point escape by RUN CMC, and a going-out-of-business fire sale at Three Dots an a Dash.</p>
 
         <!-- Main Content Grid -->
         <div class="grid-2col" style="margin-top: 25px;">
@@ -315,169 +357,191 @@
             <!-- Left Column: Recaps & Previews -->
             <div>
                 <section>
-                    <h2>WEEK 11 GAME RECAPS</h2>
+                    <h2>WEEK 12 GAME RECAPS</h2>
                     
-                    <h3>MATCHUP OF THE WEEK: White Bronco 177.50, Josh Almighty 107.05</h3>
+                    <h3>MATCHUP OF THE WEEK: White Bronco 165.40, Clench Tuxedos 120.00</h3>
                     
-                    <p>In our official Week 11 Marquee Matchup of the Week presented by <em>Gassy Gus's Artisanal Bean & Mattress Outlet</em>, White Bronco didn't just defend first place in the East—they ran Josh Almighty off the highway in a merciless 177.50 to 107.05 annihilation.</p>
+                    <p>In our official Week 12 Marquee Matchup of the Week presented by <em>Padre Murphy's Drive-Thru Exorcism & All-You-Can-Eat Shrimp Shack</em>, White Bronco spotted Clench Tuxedos a backup quarterback, left 60.50 points on the bench in street clothes, and still stuffed the synchronized Bi-Managers into a soiled rental tux, 165.40 to 120.00.</p>
                     
                     <ul>
-                        <li><strong>White Bronco Key Performers:</strong> D. Prescott (QWRT): 47.15 pts || B. Purdy (QB): 29.75 pts || J. Williams (RB): 21.10 pts || T. Bass (K): 21.00 pts || C. Lamb (WR): 19.20 pts</li>
-                        <li><strong>Josh Almighty Key/Lowest:</strong> Bears DEF: 24.00 pts || D. Moore (WR): 15.10 pts || D. Henry (RB): 14.10 pts || J. Taylor (RB): 2.70 pts || J. Allen (QB): 12.20 pts</li>
+                        <li><strong>White Bronco Key Performers:</strong> J. Williams (RB): 30.30 pts || D. Prescott (QB): 28.45 pts || M. Jones (QWRT): 21.05 pts || Jets DEF: 20.00 pts || C. Lamb (WR): 13.40 pts || D. Smith (BN): 34.00 pts</li>
+                        <li><strong>Clench Tuxedos Key/Lowest:</strong> C. Stroud (QWRT): 24.00 pts || E. Johnson (RB): 15.60 pts || A. St. Brown (WR): 14.60 pts || C. Brown (RB): 3.00 pts || J. Love (QB): 9.60 pts</li>
                     </ul>
 
                     <div class="matchup-photo-frame">
-                        <img src="week11photo.jpg" alt="White Bronco vs Josh Almighty Matchup Graphic">
-                        <div class="photo-caption">MATCHUP OF THE WEEK: STAMPEDE FOR THE THRONE! Dak Prescott (47.15) and Brock Purdy (29.75) drop 76.90 combined points while Josh Allen (12.20) and Jonathan Taylor (2.70) completely vanish in the biggest game of the year.</div>
+                        <img src="week12photo.jpg" alt="White Bronco vs Clench Tuxedos Matchup Graphic">
+                        <div class="photo-caption">MATCHUP OF THE WEEK: PROM NIGHT MASSACRE! After being mocked in Friday night group texts, emergency waiver pickup Mac Jones drops 21.05 points alongside Javonte Williams (30.30) and Dak Prescott (28.45) as White Bronco folds the Bi-Managers like a cheap lawn chair.</div>
                     </div>
 
-                    <p>Coming off a 181-point explosion in Week 10, Josh Almighty walked into Sunday looking like an unstoppable juggernaut—and left looking like roadkill. Dak Prescott went nuclear with 47.15 points, Brock Purdy added 29.75, Javonte Williams chipped in 21.10, and kicker Tyler Bass booted 21.00 points all by himself! Meanwhile, Josh Allen (12.20), Trevor Lawrence (12.75), and Jonathan Taylor (2.70) all went on unannounced vacation, leaving Jacoby Brissett's 16.50 points stranded on the bench. White Bronco improves to 9-2-0 with a two-game stranglehold on the East!</p>
+                    <p>You would think having two grown men co-managing one fantasy roster would double the brainpower, yet Clench Tuxedos continues to operate like two raccoons fighting over one steering wheel. After lighting a 3rd-round draft pick on fire last week to acquire Chase Brown, the Bi-Managers proudly trotted him out for a majestic 3.00-point belly flop while Kyren Williams (12.50) and Kyle Monangai (14.90) watched from the bench—and Jordan Love (9.60) got outscored by benched backup Tyler Shough (14.60). Meanwhile, Mac Jones (21.05) personally outscored Jordan Love, Chase Brown, and Malik Nabers (7.70) <em>combined</em> as White Bronco cruised to 10-2-0 and dropped the Tuxedos to 6-6-0 and 4th in the East.</p>
 
-                    <h3>The Pain Train 149.10, RUN CMC 108.60</h3>
-                    
-                    <p>Choo-choo, mother-lovers! Looking to upgrade their playoff seating, The Pain Train blew straight through RUN CMC’s station in a 149.10 to 108.60 statement victory.</p>
-                    
-                    <ul>
-                        <li><strong>The Pain Train Key Performers:</strong> P. Mahomes (QB): 33.20 pts || A. Jeanty (RB): 23.90 pts || C. Ward (QWRT): 23.70 pts || J. Croskey-Merritt (RB - BN): 13.70 pts</li>
-                        <li><strong>RUN CMC Key/Lowest:</strong> G. Smith (QB): 26.20 pts || J. Cook III (RB): 15.20 pts || C. McCaffrey (QWRT): 12.20 pts || B. Bowers (TE): 0.00 pts</li>
-                    </ul>
+                    <!-- EXCLUSIVE INVESTIGATIVE LEAK -->
+                    <div class="leak-box">
+                        <h2>🕵️‍♂️ EXCLUSIVE GAZETTE LEAK: FRIDAY NIGHT TEXTS EXPOSE TUXEDOS HUBRIS!</h2>
+                        <p><em>Editor's Note: The Gazette has obtained encrypted screenshots from a private Friday night league chat. To protect our whistleblower, both Clench Tuxedos co-managers remain strictly anonymous.</em></p>
+                        <p>At <strong>9:23 p.m. on Friday night</strong>, believing they were playing 4D chess, an anonymous Clench Tuxedos co-manager dropped a sports news screenshot into the chat alerting White Bronco that Brock Purdy had been ruled out—and immediately went on the offensive over White Bronco's emergency waiver claim of Mac Jones:</p>
+                        <div class="leak-quote">
+                            "Mac jones season total point a big minus! ... Would of had better chance with rogers." — <em>Anonymous Tuxedos Co-Manager #1</em>
+                        </div>
+                        <p>When White Bronco noted they had bypassed Bo Nix (-2.85 on Thursday night), the unnamed Bi-Manager inexplicably dragged <em>this very newspaper</em> into the crossfire—claiming Barry Lee Competent would say it's <em>"only a matter of time before white bronco falls off from pour choices"</em> (yes, "pour" choices, presumably referring to pouring bleach into one's eyes after watching Clench Tuxedos set a lineup) and sneering: <em>"You picked up a quart back with almost the same amount of points as bo got this week."</em></p>
+                        <p>White Bronco calmly replied, <em>"It only matters what he does on Sunday,"</em> prompting the anonymous Tuxedos operative to retreat to the universal anthem of 6-6 squads everywhere: <em>"It only matters when playoffs come."</em> Forty-eight hours later, Mac Jones dropped 21.05 points right on their heads—and considering the Tuxedos currently sit in 4th place in the East at 6-6, they might want to worry about actually making the playoffs first.</p>
+                    </div>
 
-                    <p>Patrick Mahomes (33.20), Ashton Jeanty (23.90), and Cam Ward (23.70) turned Sunday into a demolition derby, propelling The Pain Train to 5-6-0 and vaulting them past RUN CMC into the #3 seed in the West on the Points For tiebreaker (1399.55 to 1341.55)! Both squads remain safely inside the top-four playoff cut line, though RUN CMC got 26.20 from Geno Smith only to watch Brock Bowers lay a big fat goose egg (0.00) while Christian McCaffrey mustered a mortal 12.20.</p>
-
-                    <h3>Whopper Wentzday 150.80, Autobots 75.85</h3>
+                    <h3>Whopper Wentzday 184.30, The Pain Train 119.25</h3>
                     
-                    <p>The Burger King kept his grill sizzling at 500 degrees, doubling up the bye-ravaged Autobots syndicate 150.80 to 75.85 to stay tied with White Bronco for the best record in the league.</p>
-                    
-                    <ul>
-                        <li><strong>Whopper Key Performers:</strong> J. Goff (QWRT): 27.15 pts || M. Evans (WR): 16.90 pts || J. Williams (WR): 16.30 pts || J. Rodriguez (D): 16.10 pts || B. Irving (RB): 16.00 pts</li>
-                        <li><strong>Autobots Key/Lowest:</strong> F. Mendoza (QB): 26.55 pts || Cowboys DEF: 11.00 pts || J. Chase (WR): 3.10 pts || M. Jones (D): 0.00 pts (BYE)</li>
-                    </ul>
-
-                    <p>Fresh off his Wednesday trade spree, Whopper Wentzday immediately cashed in on newly acquired Jameson Williams (16.30) and Aaron Rodgers (15.25), while Jared Goff tossed 27.15 points of Grade-A beef. The Autobots mob had six players on bye, started a bye-week defender (0.00), and got just 3.10 points from Ja'Marr Chase—dropping to 2-9-0 as they count down the days until the 2027 draft.</p>
-
-                    <h3>Marr Burrow Smokes 144.35, Kyler Duty 112.25</h3>
-                    
-                    <p>Marr Burrow Smokes handled business without breaking a sweat, extinguishing Kyler Duty 144.35 to 112.25 to keep pace in the West.</p>
+                    <p>There is a reason the western conference is literally named <em>Whopper Wentzday West</em>, and in Week 12 the Burger King reminded the entire league who holds the deed to the division—turning the deep fryers up to Chernobyl levels and serving The Pain Train a 184.30 to 119.25 flame-broiled beatdown that violated at least four Geneva Conventions.</p>
                     
                     <ul>
-                        <li><strong>Marr Burrow Key Performers:</strong> J. Coleman (RB): 30.90 pts || J. Burrow (QWRT): 23.90 pts || Texans DEF: 19.00 pts || C. Williams (QB): 17.15 pts || G. Kittle (TE - BN): 15.40 pts</li>
-                        <li><strong>Kyler Duty Key/Lowest:</strong> C. Hubbard (RB): 24.00 pts || B. Mayfield (QB): 20.95 pts || T. Kelce (TE): 19.40 pts || C. Sutton (WR): 0.00 pts || T. Smack (K): 0.00 pts (BYE)</li>
+                        <li><strong>Whopper Key Performers:</strong> B. Irving (RB): 28.70 pts || Vikings DEF: 25.00 pts || B. Robinson (RB): 24.30 pts || J. Smith-Njigba (WR): 20.80 pts || J. Goff (QWRT): 18.95 pts</li>
+                        <li><strong>The Pain Train Key/Lowest:</strong> C. Ward (QWRT): 26.95 pts || D. Swift (RB): 22.20 pts || P. Mahomes (QB): 7.90 pts || J. Jefferson (WR): 7.40 pts || J. Waddle (WR): 6.30 pts</li>
                     </ul>
 
-                    <p>Jonathon Coleman erupted for 30.90 points alongside Joe Burrow (23.90) and the Texans defense (19.00) to push Marr Burrow Smokes to 8-3-0. Kyler Duty actually got strong outings from Chuba Hubbard (24.00), Baker Mayfield (20.95), and Travis Kelce (19.40), but starting a bye-week kicker, a bye-week linebacker, and zero-point Courtland Sutton kept them anchored to the bottom of the West at 2-9-0.</p>
+                    <p>Fresh off his Week 11 trade-deadline shopping spree, Whopper Wentzday unleashed a relentless wave of Bucky Irving (28.70), the Vikings defense (25.00), Bijan Robinson (24.30), and Jaxon Smith-Njigba (20.80) to post the highest single-week score in the league—and didn't even need Patriots DEF (17.00) or Ollie Gordon II (11.30), who sat on the bench outscoring half of Pain Train's starters. Meanwhile, The Pain Train rolled into Sunday riding high at #3 in the West after derailing RUN CMC a week ago, only for Patrick Mahomes (7.90), Justin Jefferson (7.40), and Jaylen Waddle (6.30) to play like they had concrete in their cleats. Rookie Cam Ward (26.95) and D'Andre Swift (22.20) shoveled coal as fast as they could (while Jacory Croskey-Merritt's 13.70 collected dust on the bench next to an empty roster spot), but the Train slipped off the tracks to 5-7-0 and fell right back behind RUN CMC on the West playoff bubble.</p>
 
-                    <h3>Clench Tuxedos 134.40, Three Dots an a Dash 113.70</h3>
+                    <h3>Danger Cats 138.20, Three Dots an a Dash 115.50</h3>
                     
-                    <p>The fairy-tale winning streak is officially over! After pulling off a pre-game trade to pry running back Chase Brown away from Three Dots an a Dash, the synchronized Bi-Managers at Clench Tuxedos snapped TDnD’s two-game heater with a 134.40 to 113.70 victory.</p>
+                    <p>Stop me if you’ve heard this broken record before: one week after winning the "Kirk Cousins Custody Bowl" with two empty lineup spots, the Danger Cats treated their second defensive slot like an optional garnish—leaving it completely blank for a second straight week—and STILL clawed past Three Dots an a Dash 138.20 to 115.50!</p>
                     
                     <ul>
-                        <li><strong>Clench Tuxedos Key Performers:</strong> C. Stroud (QB): 27.40 pts || E. Johnson (RB): 20.30 pts || N. Collins (WR): 12.80 pts || M. Nabers (WR): 11.50 pts || C. Brown (RB): 3.60 pts</li>
-                        <li><strong>Three Dots Key/Lowest:</strong> Broncos DEF: 19.00 pts || J. McCarthy (QWRT): 17.95 pts || J. Daniels (QB): 16.95 pts || B. Hall (RB): 16.00 pts || D. Metcalf (WR): 0.20 pts</li>
+                        <li><strong>Danger Cats Key/Lowest:</strong> J. Gibbs (RB): 44.20 pts || D. Watson (QWRT): 19.10 pts || C. Tate (WR): 14.10 pts || C. Watson (WR): 12.50 pts || Empty Slot (D): 0.00 pts</li>
+                        <li><strong>Three Dots Key/Lowest:</strong> J. Coker (WR): 22.20 pts || C. Little (K): 18.00 pts || J. McCarthy (QWRT): 13.30 pts || J. Daniels (QB): 6.70 pts || T. Etienne Jr. (RB): 6.90 pts</li>
                     </ul>
 
-                    <p>Ironically, Chase Brown celebrated his debut in a Tuxedo by laying a 3.60-point egg against his old club! Fortunately for the Bi-Managers, C.J. Stroud (27.40) and last week's trade prize Emmett Johnson (20.30) carried the load to push them back over .500 at 6-5-0, where they still boast the second-highest Points For in the entire league (1609.50). TDnD got solid quarterback play from J.J. McCarthy (17.95) and Jayden Daniels (16.95), but D.K. Metcalf’s 0.20-point disappearance doomed them to 3-8-0.</p>
+                    <p>Jahmyr Gibbs went full apex predator with 44.20 points—single-handedly outscoring TDnD's starting quarterback, both running backs, tight end, and entire defensive unit combined—while Deshaun Watson (19.10) backed him up and Anthony Richardson Sr. (17.40) watched from the bench behind Kirk Cousins (11.10). The victory vaults the 7-5 stray Cats past 6-6 Clench Tuxedos into 3rd place in the East, proving that ten active players and a prayer still outsmart two co-managers sharing a single brain cell. On the other sideline, Jalen Coker (22.20) and kicker Cam Little (18.00) tried to keep TDnD's pulse going (while Rams DEF's 15.00 rotted on the bench), but Jayden Daniels (6.70) and Travis Etienne Jr. (6.90) laid matching eggs—dropping TDnD to 3-9-0 and triggering an immediate going-out-of-business fire sale.</p>
 
-                    <h3>Danger Cats 93.35, Steeltown Junkies 76.50</h3>
+                    <h3>RUN CMC 126.95, Kyler Duty 125.95</h3>
                     
-                    <p>In a "Kirk Cousins Custody Bowl" so ugly it should have been aired behind a parental advisory warning, the Danger Cats clawed past Steeltown Junkies 93.35 to 76.50.</p>
+                    <p>In a finish so cruel it should come with a cardiologist's business card and a complimentary bottle of nitroglycerin, the defending Sunday Soap Opera champions RUN CMC survived a 40-point monster game from Chuba Hubbard to rob Kyler Duty by a single, agonizing point, 126.95 to 125.95!</p>
                     
                     <ul>
-                        <li><strong>Danger Cats Key/Lowest:</strong> J. Gibbs (RB): 23.80 pts || J. Sherwood (D): 11.50 pts || T. Pollard (RB): 11.00 pts || K. Cousins (QB): 7.75 pts || 2 Empty Slots: 0.00 pts || J. Herbert (BN): 21.75 pts</li>
-                        <li><strong>Steeltown Key/Lowest:</strong> H. Butker (K): 15.00 pts || D. Montgomery (RB): 12.40 pts || K. McCord (QB): 1.00 pts || K. Black (QWRT): 1.50 pts</li>
+                        <li><strong>RUN CMC Key/Lowest:</strong> R. Odunze (WR): 21.70 pts || J. Cook III (RB): 18.50 pts || G. Smith (QB): 16.95 pts || C. McCaffrey (QWRT): 14.10 pts || B. Bowers (TE): 0.00 pts</li>
+                        <li><strong>Kyler Duty Key/Lowest:</strong> C. Hubbard (RB): 40.00 pts || Ravens DEF: 16.00 pts || B. Mayfield (QB): 13.15 pts || C. Sutton (WR): 0.40 pts || M. Stafford (QWRT): 3.00 pts</li>
                     </ul>
 
-                    <p>Stop me if you’ve heard this one before: the Danger Cats left TWO starting lineup spots completely empty (a WR slot AND a defensive slot!), left Justin Herbert’s 21.75 points locked in a litter box on the bench, watched Kirk Cousins cough up a pathetic 7.75-point hairball against his former owners, and STILL WON! Why? Because Steeltown Junkies trotted out Kyle McCord (1.00) and K. Black (1.50) at Superflex, letting Harrison Butker (15.00) lead their entire franchise in scoring. The stray Cats stumble to 6-5-0 while Steeltown tumbles to 4-7-0.</p>
+                    <p>Once again proving why their name sounds like a bathroom emergency, 11th-place Kyler Duty stepped right in it at the goal line. Chuba Hubbard detonated for 40.00 points, the Ravens defense chipped in 16.00, and kicker T. Smack booted 12.00—yet Kyler Duty lost by 1.00 exact point because Matthew Stafford (3.00) and Courtland Sutton (0.40) combined for 3.40 points, leaving Quinshon Judkins (6.60) and Demario Douglas (5.90) on the bench where literally <em>any</em> warm body would have sealed the upset. Meanwhile, Rome Odunze (21.70), James Cook III (18.50), Geno Smith (16.95), and kicker Jason Sanders (14.00) overcame RUN CMC's stubborn refusal to bench an inactive Brock Bowers (0.00 for the second straight week), pushing the reigning champs back to .500 at 6-6-0 and reclaiming the #3 seed in the West.</p>
+
+                    <h3>Josh Almighty 124.15, Steeltown Junkies 99.30</h3>
+                    
+                    <p>The eastern conference may carry the name <em>The Steeltown Junkies East</em>, yet at 4-8 the Junkies are barreling straight toward the Toilet Bowl after getting muscled aside 124.15 to 99.30 by a Josh Almighty squad whose own namesake spent Thanksgiving afternoon in a food coma.</p>
+                    
+                    <ul>
+                        <li><strong>Josh Almighty Key/Lowest:</strong> J. Taylor (RB): 29.90 pts || K. Fairbairn (K): 22.00 pts || T. Lawrence (QWRT): 18.00 pts || Browns DEF: 13.00 pts || J. Allen (QB): 0.35 pts</li>
+                        <li><strong>Steeltown Key/Lowest:</strong> Steelers DEF: 34.00 pts || J. Mason (RB): 12.50 pts || T. Watt (D): 12.50 pts || M. Gesicki (TE): 1.10 pts || K. Black (QWRT): 1.60 pts</li>
+                    </ul>
+
+                    <p>Josh Allen showed up strictly for the mashed potatoes and a nap, posting an astonishing 0.35 points—while backup Jacoby Brissett (19.95), Tyler Allgeier (15.60), Emeka Egbuka (13.40), and T.J. Hockenson (13.30) combined for 62.25 points on the Almighty bench! Fortunately for 8-4 Josh Almighty, Jonathan Taylor (29.90) and kicker Ka'imi Fairbairn (22.00) hauled the dead weight across the finish line to stay #2 in the East. On the Steeltown sideline, the actual Pittsburgh Steelers defense erupted for 34.00 points—outscoring Steeltown's entire starting offensive skill group combined—and T.J. Watt added 12.50, but with Drake Maye and Puka Nacua sidelined, trotting out Kyle McCord (7.00) and K. Black (1.60) at QB/Superflex was like bringing a plastic spork to a gunfight.</p>
+
+                    <h3>Marr Burrow Smokes 111.90, Autobots 89.30</h3>
+                    
+                    <p>The league's greatest smoke-and-mirrors magic trick rolled on in Week 12 as Marr Burrow Smokes survived a negative-point tight end and a near-invisible Saquon Barkley to waltz past the 12th-place Autobots, 111.90 to 89.30.</p>
+                    
+                    <ul>
+                        <li><strong>Marr Burrow Key/Lowest:</strong> C. Williams (QB): 27.75 pts || J. Burrow (QWRT): 20.55 pts || Z. Flowers (WR): 18.00 pts || C. Loveland (TE): -2.50 pts || S. Barkley (RB): 0.70 pts</li>
+                        <li><strong>Autobots Key/Lowest:</strong> R. Stevenson (RB): 38.00 pts || O. Hampton (RB): 17.90 pts || R. Flournoy (WR): 0.00 pts || D. Goedert (TE): 0.90 pts || J. Chase (WR): 1.50 pts</li>
+                    </ul>
+
+                    <p>Somehow sitting at 9-3-0 (#2 in the West) despite ranking 7th in the league in Points For—nearly 200 points behind 6-6 Clench Tuxedos—Marr Burrow Smokes watched Saquon Barkley contribute 0.70 points, Parker Washington put up 0.00, and tight end Colston Loveland actively subtract -2.50 points from the scoreboard (while Bryce Young's 25.20 sat unused on the bench), yet Caleb Williams (27.75), Joe Burrow (20.55), and Zay Flowers (18.00) still cruised. Meanwhile, the 2-10 Autobots remain firmly welded to the league basement (1,254.75 PF) in their race for the #1 overall draft pick: Rhamondre Stevenson detonated for 38.00 points and Omarion Hampton added 17.90, only for Ja'Marr Chase (1.50), Dallas Goedert (0.90), and Ryan Flournoy (0.00) to vanish into thin air while their front office brilliantly started running back E. Demercado (1.00) in the Superflex spot with Shedeur Sanders and Jaxson Dart gathering dust on the bench.</p>
                 </section>
-
-                <!-- EDITORIAL FEATURE: WHITE BRONCO HYPE OR CURSED -->
-                <div class="editorial-box">
-                    <h2>EDITORIAL DESK: ARE WE BUYING THE WHITE BRONCO HYPE, OR ARE THEY DESIGNED TO REMAIN CURSED?</h2>
-                    <p><strong>By Barry Lee Competent</strong></p>
-                    <p>At 9-2-0 with 1,628.40 points scored and a 70-point public flogging of Josh Almighty fresh in the rearview mirror, White Bronco is currently parading around the East like they already booked the engraver for the championship trophy. On paper, it is easy to see why the bandwagon is overflowing: Dak Prescott (47.15) and Brock Purdy (29.75) are operating like a two-headed cheat code, Bo Nix is lounging on the bench as luxury Superflex insurance, and CeeDee Lamb, Drake London, Chris Olave, Javonte Williams, and Tucker Kraft give them legitimate firepower across the board.</p>
-                    <p>Hold your horses, though—before we crown them, let’s remember whose nameplate is bolted to the hood. This is <em>White Bronco</em>, a franchise historically engineered to step on a garden rake the exact nanosecond the playoffs begin! Look beneath that shiny 177.50-point hood in Week 11: their entire offense lives and dies on Dak and Purdy combining for 75 to 80 points every Sunday, while their supporting skill slots—Jaylen Warren (2.90), Adonai Mitchell (3.00), and Tyler Warren (2.20)—did little more than get their cardio in. When the cold December winds blow and one of those quarterbacks inevitably turns back into a pumpkin in Week 15, there is no bell-cow RB1 safety net waiting to catch them. Until they actually survive a postseason Sunday without choking on a hairball, this beat writer is enjoying the show—with one hand firmly on the curse alarm.</p>
-                </div>
 
                 <!-- SPECIAL INVESTIGATIVE REPORT / TRADES -->
                 <section>
-                    <h2>FRONT OFFICE WIRE: BI-MANAGERS RAID TDnD!</h2>
+                    <h2>FRONT OFFICE WIRE: TDnD HOST DOUBLE BLOCKBUSTER FIRE SALE!</h2>
                     
-                    <h3>Clench Tuxedos & Three Dots an a Dash</h3>
-                    <p><strong>Clench Tuxedos Receives:</strong> C. Brown (RB), Round 18 pick<br>
-                    <strong>Three Dots an a Dash Receives:</strong> D. Douglas (WR), Round 3 pick</p>
-                    <p><span class="grade-badge grade-aplus">Clench Tuxedos: Grade A</span> <span class="grade-badge grade-b">Three Dots an a Dash: Grade B</span></p>
-                    <p>Prior to Week 11 kickoff, the synchronized Bi-Managers at Clench Tuxedos walked right into TDnD's front office and bought starting running back Chase Brown for Demario Douglas and a 3rd-round pick! Even though Brown laid a 3.60-point egg in his debut against his former squad, stacking him alongside Kyren Williams, Kenneth Walker III, and Emmett Johnson gives the 6-5 Bi-Managers an absurdly deep stable for December. Meanwhile, 3-8 TDnD pivots toward 2027 by banking a valuable 3rd-rounder and a young receiver.</p>
+                    <h3>Trade 1: Danger Cats & Three Dots an a Dash</h3>
+                    <p><strong>Danger Cats Receive:</strong> J. Daniels (QB), T. Hunter (WR/CB), Round 8 pick<br>
+                    <strong>Three Dots an a Dash Receives:</strong> J. Herbert (QB), A. Brown (WR), J. Hurts (QB), Round 3 pick</p>
+                    <p><span class="grade-badge grade-aplus">Danger Cats: Grade A</span> <span class="grade-badge grade-aplus">Three Dots an a Dash: Grade A</span></p>
+                    <p>The Danger Cats finally solved their chronic empty-roster-slot crisis! By shipping injured franchise quarterbacks Jalen Hurts and Justin Herbert along with A.J. Brown and a 3rd-rounder to Three Dots an a Dash, the 7-5 Cats land healthy starter Jayden Daniels for their playoff push AND two-way weapon Travis Hunter to plug that cursed second defensive spot. Meanwhile, 3-9 TDnD continues its masterclass in shameless tanking—stockpiling yet another 3rd-round pick while stashing two elite Superflex quarterbacks and A.J. Brown on IR for 2027.</p>
+
+                    <h3>Trade 2: Marr Burrow Smokes & Three Dots an a Dash</h3>
+                    <p><strong>Marr Burrow Smokes Receives:</strong> B. Hall (RB), Broncos DEF, Round 12 pick<br>
+                    <strong>Three Dots an a Dash Receives:</strong> W. Marks (RB), Jaguars DEF, Round 3 pick</p>
+                    <p><span class="grade-badge grade-aplus">Marr Burrow Smokes: Grade A</span> <span class="grade-badge grade-b">Three Dots an a Dash: Grade B+</span></p>
+                    <p>Minutes after Saquon Barkley put up 0.70 points in Week 12, 9-3 Marr Burrow Smokes slammed the panic button and went all-in, raiding TDnD's clearance aisle for RB1 Breece Hall and the Broncos defense! Even though Hall is on bye in Week 13, pairing him with Barkley, Joe Burrow, and Caleb Williams gives Marr Burrow Smokes terrifying December upside. TDnD, meanwhile, is now hoarding 3rd-round picks like a doomsday prepper stockpiling canned beans—and unlike Clench Tuxedos, they actually got real assets for them.</p>
                 </section>
 
-                <!-- WEEK 12 PREVIEWS -->
+                <!-- WEEK 13 PREVIEWS -->
                 <section>
-                    <h2>WEEK 12 MATCHUP PREVIEWS</h2>
+                    <h2>WEEK 13 MATCHUP PREVIEWS</h2>
 
                     <div class="prediction-record">
-                        🎯 Gazette Odds Tracking Record: 31 - 17 (4-2 in Week 11!)
+                        🎯 Gazette Odds Tracking Record: 37 - 17 (Flawless 6-0 in Week 12!)
                     </div>
 
-                    <h3>White Bronco (9-2) vs. Clench Tuxedos (6-5)</h3>
-                    <p><em>Projection: White Bronco 136.68, Clench Tuxedos 128.99</em><br>
-                    <strong>Gazette Pick: White Bronco 🔮</strong><br>
-                    Our Week 12 Marquee Matchup of the Week, brought to you by <em>Aunt Edna's Discount Root Canal & Bait Barn</em>! The East's two highest-scoring juggernauts collide as 9-2 White Bronco (led by Dak Prescott and Brock Purdy) hosts the 6-5 Bi-Managers, who are banking on a bounce-back game from Chase Brown alongside C.J. Stroud and Amon-Ra St. Brown. Bronco edges out a classic.</p>
-
-                    <h3>Danger Cats (6-5) vs. Three Dots an a Dash (3-8)</h3>
-                    <p><em>Projection: Danger Cats 137.28, Three Dots an a Dash 125.62</em><br>
-                    <strong>Gazette Pick: Danger Cats 🔮</strong><br>
-                    Even with an empty defensive slot STILL staring back at us from the Danger Cats' roster sheet, Deshaun Watson (21.15 proj), Jahmyr Gibbs (19.46 proj), and Kirk Cousins (18.62 proj) give the felines plenty of firepower against a TDnD squad adjusting to life without Chase Brown. Cats survive another self-inflicted wound.</p>
-
-                    <h3>Josh Almighty (7-4) vs. Steeltown Junkies (4-7)</h3>
-                    <p><em>Projection: Josh Almighty 135.84, Steeltown Junkies 86.74</em><br>
-                    <strong>Gazette Pick: Josh Almighty 🔮</strong><br>
-                    Fresh off getting embarrassed by White Bronco, Josh Allen and Trevor Lawrence take out their frustration on a Steeltown roster projecting just 86.74 points with Drake Maye and Puka Nacua still sidelined. Almighty bounces back in a landslide.</p>
-
-                    <h3>Whopper Wentzday (9-2) vs. The Pain Train (5-6)</h3>
-                    <p><em>Projection: Whopper Wentzday 144.57, The Pain Train 118.46</em><br>
+                    <h3>Marr Burrow Smokes (9-3) vs. Whopper Wentzday (10-2)</h3>
+                    <p><em>Projection: Marr Burrow Smokes 122.78, Whopper Wentzday 148.89</em><br>
                     <strong>Gazette Pick: Whopper Wentzday 🔮</strong><br>
-                    Huge West division clash! The Pain Train just climbed into the #3 seed, but now has to survive a road trip to face the 9-2 Burger King, who finally gets Bijan Robinson (15.22 proj) back off bye to pair with Bucky Irving and Jared Goff. Whopper keeps rolling.</p>
+                    Our Week 13 Marquee Matchup of the Week, brought to you by <em>Cousin Cletus's Mobile Taxidermy & Marriage Counseling</em>! First place in <em>Whopper Wentzday West</em> is up for grabs, pitting the league's highest-scoring juggernaut (1,831.35 PF) against its luckiest 9-3 smoke-and-mirrors act. Unfortunately for Marr Burrow Smokes, their front office has impeccable comedic timing: shiny new trade acquisition Breece Hall and WR1 Zay Flowers are both on bye, while Saquon Barkley is currently benched behind Jonathon Coleman. Whopper rides Sam Darnold, Jared Goff, Bijan Robinson, and Bucky Irving to sole possession of the West crown.</p>
 
-                    <h3>Marr Burrow Smokes (8-3) vs. Autobots (2-9)</h3>
-                    <p><em>Projection: Marr Burrow Smokes 146.65, Autobots 93.29</em><br>
-                    <strong>Gazette Pick: Marr Burrow Smokes 🔮</strong><br>
-                    Joe Burrow (28.90 proj) and Caleb Williams (22.25 proj) have Marr Burrow Smokes projecting a league-high 146.65 points, while the Autobots mob is currently starting tight end Dallas Goedert in their Superflex spot. Chalk up another W for Marr Burrow.</p>
+                    <h3>Danger Cats (7-5) vs. Josh Almighty (8-4)</h3>
+                    <p><em>Projection: Danger Cats 140.66, Josh Almighty 101.29</em><br>
+                    <strong>Gazette Pick: Danger Cats 🔮</strong><br>
+                    Massive East seeding showdown with #2 on the line! Stop the presses and alert the Vatican: the Danger Cats are currently projecting <strong>eleven whole active starters</strong>—debuting newly acquired Jayden Daniels (25.27 proj) alongside two-way unicorn Travis Hunter (6.69 proj) in that notoriously cursed second defensive spot! Across the field, Josh Almighty has been hit by a biblical bye-week plague, losing Jonathan Taylor, Derrick Henry, Garrett Wilson, Roquan Smith, and Jacoby Brissett all at once. The Cats leapfrog Almighty into second place in the East.</p>
 
-                    <h3>RUN CMC (5-6) vs. Kyler Duty (2-9)</h3>
-                    <p><em>Projection: RUN CMC 119.19, Kyler Duty 101.01</em><br>
+                    <h3>White Bronco (10-2) vs. Three Dots an a Dash (3-9)</h3>
+                    <p><em>Projection: White Bronco 105.14, Three Dots an a Dash 79.12</em><br>
+                    <strong>Gazette Pick: White Bronco 🔮</strong><br>
+                    White Bronco has Jets DEF and J. Chinn on bye (and Drake London resting on the bench), yet still faces a TDnD roster currently sporting two empty starting slots after auctioning off half its active roster for 2027 lottery tickets. Bronco cruises to 11-2 in pajamas—no "pour choices" required.</p>
+
+                    <h3>Steeltown Junkies (4-8) vs. Clench Tuxedos (6-6)</h3>
+                    <p><em>Projection: Steeltown Junkies 72.02, Clench Tuxedos 114.70</em><br>
+                    <strong>Gazette Pick: Clench Tuxedos 🔮</strong><br>
+                    Can the namesake of <em>The Steeltown Junkies East</em> play spoiler, or will the anonymous Bi-Managers at Clench Tuxedos trip over their own cummerbunds again? Right now, the Tuxedos have Baltimore safety Malaki Starks sitting in a starting defensive slot on a <strong>BYE WEEK (0.00 proj)</strong> while leaving Kyren Williams (10.91 proj) and Kenneth Walker III (14.74 proj) on the bench so Chase Brown can chase another 3-point masterpiece! Fortunately for the unnamed Tuxedos duo, Steeltown Junkies is projecting a radioactive 72.02 points, meaning even a two-headed coaching disaster should stumble into a win.</p>
+
+                    <h3>Kyler Duty (2-10) vs. The Pain Train (5-7)</h3>
+                    <p><em>Projection: Kyler Duty 102.94, The Pain Train 120.74</em><br>
+                    <strong>Gazette Pick: The Pain Train 🔮</strong><br>
+                    After getting flattened by Whopper and knocked out of the #3 seed in the West, The Pain Train cannot afford to drop a trap game to 11th-place Kyler Duty. Even with Ashton Jeanty and N. Dean hitting their bye week, Patrick Mahomes (18.84 proj), Cam Ward (18.84 proj), and Justin Jefferson have way too much horsepower for Kyler Duty—especially with the Ravens defense on bye and Chuba Hubbard unlikely to drop another 40-burger to bail them out. The Train gets back on the rails.</p>
+
+                    <h3>RUN CMC (6-6) vs. Autobots (2-10)</h3>
+                    <p><em>Projection: RUN CMC 82.15, Autobots 75.28</em><br>
                     <strong>Gazette Pick: RUN CMC 🔮</strong><br>
-                    After getting bumped down to the #4 seed on Points For, RUN CMC gets a prime bounce-back spot to pad their playoff cushion against 2-9 Kyler Duty (who currently has Matthew Stafford's 18.30 projection sitting on the bench behind Rico Dowdle). Christian McCaffrey and James Cook get RUN CMC back to .500.</p>
+                    A glorious, mud-splattered bye-week pillow fight between the reigning champions and the league's 12th-place tank commander! RUN CMC has four starters on bye (Geno Smith, Braelon Allen, Brock Bowers, and Jason Sanders) and Lamar Jackson on IR, while the Autobots are stubbornly starting running back E. Demercado (0.69 proj) in Superflex with Shedeur Sanders (14.50 proj) parked on the bench. Christian McCaffrey and James Cook drag RUN CMC across the finish line in an 80-point thriller.</p>
                 </section>
             </div>
 
-            <!-- Right Column: Standings -->
+            <!-- Right Column: Standings & Clench Tuxedos Roast Box -->
             <div>
                 <div class="standings-box">
                     <h3>The Steeltown Junkies East</h3>
                     <ul class="standings-list">
-                        <li><span>White Bronco</span> <strong>9-2-0 (1628.40 PF)</strong></li>
-                        <li><span>Josh Almighty</span> <strong>7-4-0 (1581.75 PF)</strong></li>
-                        <li><span>Clench Tuxedos</span> <strong>6-5-0 (1609.50 PF)</strong></li>
-                        <li><span>Danger Cats</span> <strong>6-5-0 (1440.85 PF)</strong></li>
+                        <li><span>White Bronco</span> <strong>10-2-0 (1793.80 PF)</strong></li>
+                        <li><span>Josh Almighty</span> <strong>8-4-0 (1705.90 PF)</strong></li>
+                        <li><span>Danger Cats</span> <strong>7-5-0 (1579.05 PF)</strong></li>
+                        <li><span>Clench Tuxedos</span> <strong>6-6-0 (1729.50 PF)</strong></li>
                     </ul>
                     <div class="cutoff">--- TOILET BOWL BOUND ---</div>
                     <ul class="standings-list">
-                        <li><span>Steeltown Junkies</span> <strong>4-7-0 (1200.20 PF)</strong></li>
-                        <li><span>Three Dots an a Dash</span> <strong>3-8-0 (1262.70 PF)</strong></li>
+                        <li><span>Steeltown Junkies</span> <strong>4-8-0 (1299.50 PF)</strong></li>
+                        <li><span>Three Dots an a Dash</span> <strong>3-9-0 (1378.20 PF)</strong></li>
                     </ul>
                 </div>
 
                 <div class="standings-box">
                     <h3>Whopper Wentzday West</h3>
                     <ul class="standings-list">
-                        <li><span>Whopper Wentzday</span> <strong>9-2-0 (1647.05 PF)</strong></li>
-                        <li><span>Marr Burrow Smokes</span> <strong>8-3-0 (1437.35 PF)</strong></li>
-                        <li><span>The Pain Train</span> <strong>5-6-0 (1399.55 PF)</strong></li>
-                        <li><span>RUN CMC</span> <strong>5-6-0 (1341.55 PF)</strong></li>
+                        <li><span>Whopper Wentzday</span> <strong>10-2-0 (1831.35 PF)</strong></li>
+                        <li><span>Marr Burrow Smokes</span> <strong>9-3-0 (1549.25 PF)</strong></li>
+                        <li><span>RUN CMC</span> <strong>6-6-0 (1468.50 PF)</strong></li>
+                        <li><span>The Pain Train</span> <strong>5-7-0 (1518.80 PF)</strong></li>
                     </ul>
                     <div class="cutoff">--- TOILET BOWL BOUND ---</div>
                     <ul class="standings-list">
-                        <li><span>Autobots</span> <strong>2-9-0 (1165.45 PF)</strong></li>
-                        <li><span>Kyler Duty</span> <strong>2-9-0 (1152.30 PF)</strong></li>
+                        <li><span>Kyler Duty</span> <strong>2-10-0 (1278.25 PF)</strong></li>
+                        <li><span>Autobots</span> <strong>2-10-0 (1254.75 PF)</strong></li>
                     </ul>
+                </div>
+
+                <div class="roast-box">
+                    <h3>🚨 BI-MANAGER AUTOPSY: CLENCH TUXEDOS</h3>
+                    <p><strong>How to Score 1,729.50 Points and Still Be Painfully Average</strong></p>
+                    <p>Lead scientist John Whitlock and his team in The Pauline Johnson Science Room are baffled by Clench Tuxedos—a franchise boasting the <strong>3rd-highest Points For in the entire league</strong> yet somehow sitting at <strong>6-6-0</strong> in 4th place in the East.</p>
+                    <ul>
+                        <li><strong>The Chase Brown Tax:</strong> Traded away a 3rd-round pick for two combined starts totaling <strong>6.60 points</strong> (3.60 in Wk 11, 3.00 in Wk 12).</li>
+                        <li><strong>Friday Night Foot-in-Mouth:</strong> One anonymous co-manager mocked Mac Jones as a "big minus" on Friday night, only for Jones (21.05) to outscore Jordan Love, Chase Brown, and Malik Nabers combined on Sunday.</li>
+                        <li><strong>Two Heads, Zero Clue:</strong> Co-management has turned "who should we bench?" into a weekly synchronized swan dive—leaving 42.00 points on the bench in Week 12 alone while currently starting bye-week safety Malaki Starks in Week 13 as each partner waits for the other to press "Save."</li>
+                    </ul>
+                    <p style="margin-bottom:0;"><em>Verdict: All tux, no trousers.</em></p>
                 </div>
             </div>
 
