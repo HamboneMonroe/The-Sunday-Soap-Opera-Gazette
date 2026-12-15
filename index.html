@@ -3,15 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Sunday Soap Opera Gazette - Vol. 16, Issue 13</title>
+    <title>The Sunday Soap Opera Gazette - Vol. 16, Issue 14</title>
     <style>
         :root {
             --primary-dark: #1f1913;
             --paper-bg: #e8dcc4;
             --paper-box: #dfd1b5;
+            --paper-highlight: #d5c4a1;
             --ink-black: #262019;
             --border-color: #2f261d;
             --accent-red: #7a1c1c;
+            --accent-gold: #8a641c;
         }
 
         body {
@@ -24,7 +26,7 @@
         }
 
         .newspaper-container {
-            max-width: 1000px;
+            max-width: 1040px;
             background-color: var(--paper-bg);
             background-image: 
                 radial-gradient(rgba(112, 88, 56, 0.08) 1px, transparent 0),
@@ -83,7 +85,7 @@
             font-family: 'Times New Roman', serif;
             font-size: 1.8rem;
             text-transform: uppercase;
-            line-height: 1.2;
+            line-height: 1.22;
             margin-bottom: 10px;
             text-align: center;
             color: var(--primary-dark);
@@ -103,12 +105,18 @@
         /* Layout Columns */
         .grid-2col {
             display: grid;
-            grid-template-columns: 2fr 1fr;
+            grid-template-columns: 2.1fr 1fr;
             gap: 30px;
         }
 
+        @media (max-width: 820px) {
+            .grid-2col {
+                grid-template-columns: 1fr;
+            }
+        }
+
         section {
-            margin-bottom: 25px;
+            margin-bottom: 26px;
             border-bottom: 1px solid #b5a488;
             padding-bottom: 20px;
         }
@@ -125,12 +133,12 @@
 
         h3 {
             font-family: 'Times New Roman', serif;
-            font-size: 1.1rem;
-            margin-top: 16px;
+            font-size: 1.12rem;
+            margin-top: 18px;
             margin-bottom: 8px;
             color: var(--primary-dark);
             border-bottom: 1px dotted #7d6d58;
-            padding-bottom: 2px;
+            padding-bottom: 3px;
         }
 
         p {
@@ -148,34 +156,24 @@
 
         li {
             margin-bottom: 4px;
-            line-height: 1.4;
+            line-height: 1.45;
         }
 
-        /* Investigative / Front Office Box */
-        .leak-box {
+        /* Banner Announcement Box */
+        .banner-box {
             background-color: var(--paper-box);
-            border: 2px solid var(--border-color);
-            padding: 18px 20px;
-            margin: 20px 0;
-            box-shadow: inset 0 0 28px rgba(120, 95, 60, 0.22);
+            border: 3px double var(--border-color);
+            padding: 18px 22px;
+            margin: 20px 0 26px 0;
+            box-shadow: inset 0 0 32px rgba(138, 100, 28, 0.22);
         }
 
-        .leak-box h2 {
-            font-size: 1.25rem;
-            color: var(--accent-red);
+        .banner-box h2 {
+            color: var(--accent-gold);
             border-bottom: 2px solid var(--border-color);
-            margin-bottom: 10px;
-        }
-
-        .leak-quote {
-            border-left: 3px solid var(--accent-red);
-            padding-left: 12px;
-            margin: 10px 0;
-            font-style: italic;
-            color: #2c2218;
-            background: rgba(255, 250, 240, 0.28);
-            padding-top: 6px;
-            padding-bottom: 6px;
+            text-align: center;
+            font-size: 1.35rem;
+            letter-spacing: 0.5px;
         }
 
         /* Photo Frame */
@@ -203,6 +201,171 @@
             margin-top: 8px;
         }
 
+        /* Playoff Landscape & Quarterfinal Cards */
+        .playoff-landscape-box {
+            background-color: var(--paper-box);
+            border: 2px solid var(--border-color);
+            padding: 20px;
+            margin: 18px 0 24px 0;
+            box-shadow: inset 0 0 25px rgba(120, 95, 60, 0.2);
+        }
+
+        .seed-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin: 14px 0;
+        }
+
+        @media (max-width: 650px) {
+            .seed-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .seed-card {
+            background: rgba(255, 250, 240, 0.35);
+            border: 1px solid #7d6d58;
+            padding: 10px 12px;
+            font-size: 0.86rem;
+        }
+
+        .seed-card-header {
+            font-weight: bold;
+            text-transform: uppercase;
+            color: var(--primary-dark);
+            border-bottom: 1px dotted #7d6d58;
+            padding-bottom: 4px;
+            margin-bottom: 6px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        /* Toilet Bowl Bracket Styling */
+        .toilet-bowl-section {
+            background-color: var(--paper-box);
+            border: 3px double var(--border-color);
+            padding: 22px;
+            margin: 26px 0;
+            box-shadow: inset 0 0 30px rgba(122, 28, 28, 0.14);
+        }
+
+        .toilet-bowl-section h2 {
+            text-align: center;
+            color: var(--accent-red);
+            font-size: 1.45rem;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 6px;
+        }
+
+        .bracket-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 18px;
+            margin: 22px 0;
+            overflow-x: auto;
+            padding: 10px 4px;
+        }
+
+        .bracket-round {
+            flex: 1;
+            min-width: 240px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .bracket-round-title {
+            text-align: center;
+            font-size: 0.82rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #4a3f33;
+            border-bottom: 1px solid #7d6d58;
+            padding-bottom: 4px;
+            margin-bottom: 4px;
+        }
+
+        .bracket-matchup {
+            background: #efe5d1;
+            border: 2px solid var(--border-color);
+            box-shadow: 3px 3px 0px rgba(47, 38, 29, 0.25);
+        }
+
+        .bracket-matchup-label {
+            background: var(--border-color);
+            color: #f4ebd9;
+            font-size: 0.72rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            padding: 3px 8px;
+            letter-spacing: 0.5px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .bracket-team {
+            padding: 8px 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.88rem;
+            border-bottom: 1px dotted #8c7b64;
+        }
+
+        .bracket-team:last-child {
+            border-bottom: none;
+        }
+
+        .bracket-seed {
+            font-weight: bold;
+            color: var(--accent-red);
+            margin-right: 6px;
+        }
+
+        .bracket-record {
+            font-size: 0.78rem;
+            color: #4a3f33;
+            font-weight: bold;
+        }
+
+        .former-champ-badge {
+            display: inline-block;
+            background: var(--accent-gold);
+            color: #fff8eb;
+            font-size: 0.65rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            padding: 1px 5px;
+            border-radius: 2px;
+            margin-left: 5px;
+            vertical-align: middle;
+        }
+
+        .bracket-connector {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.4rem;
+            color: var(--border-color);
+            font-weight: bold;
+        }
+
+        .prize-banner {
+            background: var(--border-color);
+            color: #f5ebd6;
+            text-align: center;
+            padding: 8px 12px;
+            font-size: 0.82rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-top: 8px;
+        }
+
         /* Standings & Sidebar Boxes */
         .standings-box {
             background-color: var(--paper-box);
@@ -220,14 +383,14 @@
         }
 
         .standings-list {
-            font-size: 0.85rem;
+            font-size: 0.84rem;
             list-style: none;
             padding: 0;
             margin: 0;
         }
 
         .standings-list li {
-            padding: 4px 0;
+            padding: 5px 0;
             border-bottom: 1px dotted #9e8d74;
             display: flex;
             justify-content: space-between;
@@ -300,8 +463,8 @@
 
 <div class="newspaper-container">
 
-    <!-- ISSUE VOLUME 16, ISSUE 13 -->
-    <div id="issue-vol16-13" class="gazette-issue">
+    <!-- ISSUE VOLUME 16, ISSUE 14 -->
+    <div id="issue-vol16-14" class="gazette-issue">
         
         <!-- Masthead -->
         <div class="masthead">
@@ -310,16 +473,22 @@
         </div>
 
         <div class="edition-bar">
-            <span>Vol. 16 — Issue 13</span>
-            <span>Week 13 Recap & Week 14 Previews</span>
+            <span>Vol. 16 — Issue 14</span>
+            <span>Regular Season Finale & Playoff / Toilet Bowl Bracket Edition</span>
             <span>December 2026</span>
         </div>
 
         <!-- Main Headline & Byline -->
-        <h1 class="lead-headline">SMOKE AND MIRRORS TOPPLE THE BURGER KING AS MARR BURROW SMOKES UPSETS WHOPPER WENTZDAY; CELLAR-DWELLING AUTOBOTS SHOCK RUN CMC; WHITE BRONCO ROLLS TO 11-2!</h1>
-        <span class="byline">By Barry Lee Competent | Chief Investigative Correspondent, Pullet Surprise Winner & Official Whopper Wentzday Drive-Thru Apologist</span>
+        <h1 class="lead-headline">HANG THE BANNER: WHITE BRONCO CLAIMS LEAGUE CHAMPIONSHIP AT 12-2; WHOPPER WENTZDAY ERUPTS FOR 208 TO LOCK UP THE WEST; WEEK 14 UPSETS REWRITE PLAYOFF & TOILET BOWL BRACKETS!</h1>
+        <span class="byline">By Barry Lee Competent | Chief Investigative Correspondent, Pullet Surprise Winner & Official Broadcast Schedule Critic</span>
 
-        <p>Hide your drive-thru receipts, check your starting lineups for bye-week landmines, and bow before the black-magic voodoo of Marr Burrow Smokes! Week 13 in The Sunday Soap Opera detonated the Western Conference standings as Marr Burrow Smokes pulled off a 116.40 to 109.45 heist over 49-point favorite Whopper Wentzday to forge a first-place tie atop the West, the last-place Autobots stunned RUN CMC to drop them to the #8 seed, and White Bronco casually cruised to 11-2-0 behind a 37.40-point Brock Purdy homecoming.</p>
+        <p>Fourteen weeks of 33-year goldfish karma, anonymous Bi-Manager group-chat meltdowns, bench-point tragedies, and Sunday morning lineup negligence have officially concluded—and the postseason map is set! <strong>White Bronco (12-2-0, 2,053.00 PF)</strong> finished off a dominant regular season by defeating outgoing champion Steeltown Junkies to capture the official League Champion banner and the #1 overall seed, while <strong>Whopper Wentzday (11-3-0, 2,148.90 PF)</strong> detonated for a jaw-dropping <strong>208.10 points</strong> to slam the door on Marr Burrow Smokes's final-week push and lock down the Western Conference crown and the #2 seed.</p>
+
+        <!-- League Champion Banner Callout -->
+        <div class="banner-box">
+            <h2>🏆 OFFICIAL COMMUNIQUE: WHITE BRONCO WINS 2026 REGULAR SEASON BANNER 🏆</h2>
+            <p style="margin-bottom: 0;">Raise the rafters and engrave the trophy! Navigating a brutal Week 14 bye that sidelined its entire Dallas Cowboys core (Dak Prescott, CeeDee Lamb, and Javonte Williams), <strong>White Bronco</strong> still cruised past defending champion Steeltown Junkies, 127.55 to 108.45. Finishing at an untouchable <strong>12-2-0 (2,053.00 PF)</strong>—three full games clear of a loaded Eastern Conference that put three teams over 1,960 points—White Bronco claims the 2026 League Champion banner and opens the postseason against #8 seed RUN CMC.</p>
+        </div>
 
         <!-- Main Content Grid -->
         <div class="grid-2col" style="margin-top: 25px;">
@@ -327,179 +496,272 @@
             <!-- Left Column: Recaps & Previews -->
             <div>
                 <section>
-                    <h2>WEEK 13 GAME RECAPS</h2>
+                    <h2>WEEK 14 REGULAR SEASON FINALE RECAPS</h2>
                     
-                    <h3>MATCHUP OF THE WEEK: Marr Burrow Smokes 116.40, Whopper Wentzday 109.45</h3>
+                    <h3>LEAGUE MATCHUP OF THE WEEK: White Bronco 127.55, Steeltown Junkies 108.45</h3>
                     
-                    <p>In our official Week 13 Marquee Matchup of the Week presented by <em>Uncle Mel's Discount Parachute Repairs & All-Day Breakfast Buffet</em>, the league's greatest smoke-and-mirrors illusionists struck again! Projected to lose by nearly 50 points (109.97 to 158.43) against a Whopper Wentzday juggernaut coming off a nuclear 184.30-point Week 12 explosion, Marr Burrow Smokes bench-warmered Saquon Barkley, ate two active zeros at wide receiver, and STILL hijacked the Burger King's crown, 116.40 to 109.45!</p>
+                    <p>In what will go down in league lore alongside the Great 1993 Goldfish Tragedy as one of the all-time front-office blunders, the league's broadcast committee—sponsored by <em>The League Office Blindfolded Dartboard & Broadcast Scheduling Committee</em>—selected an 11-2 White Bronco juggernaut cruising past an eliminated 4-9 Steeltown Junkies squad as the Week 14 Marquee Matchup of the Week while three massive playoff-seeding wars raged elsewhere on the schedule!</p>
                     
                     <ul>
-                        <li><strong>Marr Burrow Key Performers:</strong> C. Williams (QB): 30.50 pts || J. Coleman (RB): 15.30 pts || A. Jones Sr. (RB): 14.80 pts || C. Santos (K): 12.00 pts || Broncos DEF: 12.00 pts || S. Barkley (BN): 23.80 pts</li>
-                        <li><strong>Whopper Key/Lowest:</strong> J. Goff (QWRT): 17.90 pts || B. Irving (RB): 17.80 pts || T. McMillan (WR): 15.40 pts || S. Darnold (QB): 6.65 pts || J. Smith-Njigba (WR): 3.20 pts || J. Williams (WR): 2.40 pts</li>
+                        <li><strong>White Bronco Key/Lowest:</strong> B. Purdy (QWRT): 24.65 pts || C. Olave (WR): 20.60 pts || D. London (WR): 18.60 pts || 49ers DEF: 18.00 pts || B. Nix (QB): 16.30 pts || D. Smith (WR): 0.00 pts || T. Bass (K): -2.00 pts</li>
+                        <li><strong>Steeltown Key/Lowest:</strong> K. McCord (QB): 21.25 pts || M. Gay (K): 18.00 pts || J. Meyers (WR): 14.80 pts || K. Black (QWRT): 12.00 pts || Buccaneers DEF (BN): 15.00 pts</li>
                     </ul>
 
                     <div class="matchup-photo-frame">
-                        <img src="week13photo.jpg" alt="Marr Burrow Smokes vs Whopper Wentzday Matchup Graphic">
-                        <div class="photo-caption">MATCHUP OF THE WEEK: ROYAL ROBBERY IN THE WEST! Caleb Williams drops 30.50 points and newly acquired Broncos DEF adds 12.00 as Marr Burrow Smokes survives benching Saquon Barkley (23.80) to upset Whopper Wentzday and tie for first place at 10-3-0.</div>
+                        <img src="week14photo.jpg" alt="White Bronco vs Steeltown Junkies Week 14 Matchup Graphic">
+                        <div class="photo-caption">MATCHUP OF THE WEEK: BANNER NIGHT IN THE EAST! Even with DeVonta Smith (0.00) held catchless in Philly's 27-0 shutout loss to Indy and Tyler Bass (-2.00) misfiring, Brock Purdy (24.65) and the 49ers DEF (18.00) carried White Bronco to 12-2-0 and the regular-season banner.</div>
                     </div>
 
-                    <p>Scientists still cannot explain how Marr Burrow Smokes sits at 10-3-0 while ranking 6th in the league in Points For (1,665.65 PF)—nearly 280 points behind Whopper Wentzday (1,940.80 PF)—yet every Sunday the fantasy gods bend the laws of physics in their favor. Even with newly acquired Breece Hall and Zay Flowers on bye, Joe Burrow slogging through a 7.30-point afternoon, Parker Washington (0.00) and A. Williams (0.00) putting up goose eggs, and both Saquon Barkley (23.80) and Bryce Young (21.75) flexing on the bench, Caleb Williams (30.50) and the recently acquired Broncos defense (12.00) carried the Smokes across the finish line. On the other side of the counter, Whopper's flame-broiled offense completely froze over: Sam Darnold (6.65), Jaxon Smith-Njigba (3.20), and Jameson Williams (2.40) vanished into thin air while Spencer Rattler's 13.20 watched from the bench, turning a supposed coronation into a deadlock atop <em>Whopper Wentzday West</em>.</p>
+                    <p>Why the league office insisted on spotlighting an eliminated 4-9 defending champion in Week 14 when <em>Clench Tuxedos vs. Danger Cats</em>, <em>The Pain Train vs. Marr Burrow Smokes</em>, and <em>Whopper Wentzday vs. RUN CMC</em> all carried direct Quarterfinal bracket consequences remains a mystery even John Whitlock's lab couldn't solve. To their credit, the 2025 champion Steeltown Junkies refused to roll over: despite missing Drake Maye, Puka Nacua, and David Montgomery, Steeltown shattered its 77.60 projection by over 30 points behind Kyle McCord (21.25) and Matt Gay (18.00). Still, White Bronco spotted them a zero from DeVonta Smith and a -2.00 from Tyler Bass, locked up the banner at 12-2-0, and sent Steeltown (4-10-0) into the Toilet Bowl as the #9 seed.</p>
 
-                    <h3>Autobots 134.15, RUN CMC 113.80</h3>
+                    <h3>Clench Tuxedos 142.00, Danger Cats 126.75 <em>(MASSIVE EAST SEEDING SWING!)</em></h3>
                     
-                    <p>Stop the presses, sound the sirens, and hide RUN CMC's seeding tiebreaker! Entering Week 13 dead last in 12th place at 2-10-0, the Autobots finally read the Gazette, fixed their catastrophic Superflex malpractice, and ambushed RUN CMC, 134.15 to 113.80!</p>
-                    
-                    <ul>
-                        <li><strong>Autobots Key Performers:</strong> S. Sanders (QB): 25.95 pts || Z. Charbonnet (QWRT): 24.50 pts || J. Chase (WR): 18.20 pts || W. Reichard (K): 17.00 pts || Cowboys DEF: -2.00 pts</li>
-                        <li><strong>RUN CMC Key/Lowest:</strong> R. Odunze (WR): 26.90 pts || C. McCaffrey (QWRT): 19.80 pts || K. Shakir (WR): 16.00 pts || B. Allen (RB - Bye): 0.00 pts || J. Sanders (K - Bye): 0.00 pts</li>
-                    </ul>
-
-                    <p>After weeks of stubbornly starting E. Demercado in Superflex while real quarterbacks rotted on the bench, the Autobots front office unleashed second-year quarterback Shedeur Sanders (25.95) and Zach Charbonnet (24.50), got 18.20 from Ja'Marr Chase and 17.00 from kicker Will Reichard, and overcame a -2.00 meltdown from the Cowboys defense to climb out of the league cellar! Meanwhile, 6-7 RUN CMC committed pure front-office self-sabotage: despite monster games from Rome Odunze (26.90), Christian McCaffrey (19.80), and Khalil Shakir (16.00), RUN CMC left TWO bye-week starters—running back Braelon Allen (0.00) and kicker Jason Sanders (0.00)—locked in the lineup, gifting away 20.35 points and slipping behind The Pain Train into the #4 spot in the West (still comfortably three games clear of the Toilet Bowl cutoff, though staring down a brutal #8-seed first-round date with 11-2 White Bronco)!</p>
-
-                    <h3>The Pain Train 139.50, Kyler Duty 118.20</h3>
-                    
-                    <p>Seizing full advantage of RUN CMC's bye-week faceplant, The Pain Train roared back onto the tracks at 6-7-0—blasting past Kyler Duty 139.50 to 118.20 to leapfrog RUN CMC for the #3 seed in the West and shove Kyler Duty straight into the league basement!</p>
+                    <p>Now <em>this</em> was the true East Division thriller that deserved the Marquee spotlight! After spending half the season getting roasted in our Bi-Manager Autopsies for failing to coordinate their thumbs before kickoff, the anonymous Bi-Managers at Clench Tuxedos rode a 38.10-point masterclass from Jordan Love to topple the Danger Cats, 142.00 to 126.75—forging an 8-6-0 tie and leaping into the <strong>#5 overall seed</strong> on the Points For tiebreaker (2,000.30 to 1,842.20 PF)!</p>
                     
                     <ul>
-                        <li><strong>The Pain Train Key/Lowest:</strong> C. Ward (QWRT): 32.95 pts || J. Jefferson (WR): 29.90 pts || M. Golden (WR): 19.60 pts || P. Mahomes (QB): 12.35 pts || D. Swift (RB): 3.50 pts</li>
-                        <li><strong>Kyler Duty Key/Lowest:</strong> B. Mayfield (QB): 22.70 pts || Bears DEF: 20.00 pts || T. Smack (K): 20.00 pts || C. Sutton (WR): 0.00 pts || G. Pickens (WR): 2.30 pts</li>
+                        <li><strong>Clench Tuxedos Key Performers:</strong> J. Love (QB): 38.10 pts || C. Stroud (QWRT): 16.80 pts || K. Monangai (RB): 15.20 pts || A. St. Brown (WR): 15.20 pts || C. Brown (BN): 17.00 pts</li>
+                        <li><strong>Danger Cats Key/Lowest:</strong> Seahawks DEF: 25.00 pts || T. Pollard (RB): 19.80 pts || C. Tate (WR): 17.20 pts || J. Jacobs (RB): 15.10 pts || K. Cousins (QWRT): 2.20 pts || A. Richardson Sr. (BN): 33.60 pts</li>
                     </ul>
 
-                    <p>Second-year quarterback Cam Ward (32.95) continues to play like a cheat code in Superflex, teaming up with a resurgent Justin Jefferson (29.90) and Matthew Golden (19.60) to make Patrick Mahomes's pedestrian 12.35-point outing completely irrelevant. Credit where it's due to 2-11 Kyler Duty for making a savvy Saturday afternoon waiver snag—dropping the bye-week Ravens defense for the Bears DEF (20.00 pts!) alongside kicker T. Smack (20.00) and Baker Mayfield (22.70)—but Courtland Sutton posted his second consecutive goose egg (0.00 after 0.40 in Week 12), George Pickens (2.30) and Travis Kelce (2.40) disappeared, and Kyler Duty plunged to 12th overall.</p>
+                    <p>That 15.25-point result completely flipped the middle of the playoff bracket: Clench Tuxedos became the third team in the league to crack the 2,000-point barrier and earned a Round 1 East rivalry date with #4 Josh Almighty, while the Danger Cats tumbled to the #6 seed. After spending three straight weeks leaving a bye-week linebacker in their starting lineup, the Cats finally started eleven active players—only to leave Anthony Richardson Sr. (<strong>33.60 pts</strong>) rotting on the bench behind Kirk Cousins (2.20), a 31.40-point blunder that literally cost them a seed!</p>
 
-                    <h3>Danger Cats 136.40, Josh Almighty 104.60</h3>
+                    <h3>The Pain Train 141.50, Marr Burrow Smokes 101.25 <em>(WEST CHASE ENDED & #7 SEED CLINCHED!)</em></h3>
                     
-                    <p>The Danger Cats have officially turned roster negligence into an avant-garde art form: even after trading for two-way unicorn Travis Hunter specifically to plug their cursed second defensive slot, the 8-5 stray Cats STILL left a bye-week linebacker (J. Sherwood, 0.00) in their lineup for a third consecutive week—and STILL mauled Josh Almighty 136.40 to 104.60 to tie for second place in the East!</p>
+                    <p>All season long, Marr Burrow Smokes defied every law of fantasy physics—riding smoke, mirrors, and opponent faceplants to pull even with Whopper Wentzday in the loss column after Week 13 in a miraculous bid to steal the Western Conference crown. In Week 14, the illusion finally shattered: Marr Burrow Smokes left an <strong>empty defensive slot (0.00)</strong> and watched backup Bryce Young detonate for <strong>38.30 points on the bench</strong> while The Pain Train rolled to a 141.50 to 101.25 blowout!</p>
                     
                     <ul>
-                        <li><strong>Danger Cats Key/Lowest:</strong> K. Cousins (QWRT): 27.50 pts || C. Tate (WR): 25.70 pts || J. Gibbs (RB): 18.50 pts || C. Watson (WR): 17.30 pts || J. Daniels (QB): -0.60 pts || J. Sherwood (D - Bye): 0.00 pts</li>
-                        <li><strong>Josh Almighty Key/Lowest:</strong> J. Allen (QB): 28.85 pts || T. Allgeier (RB): 20.80 pts || I. Likely (TE): 14.70 pts || D. Henry (RB - Bye): 0.00 pts || D. Samuel Sr. (WR - Out): 0.00 pts || Browns DEF (BN): 20.00 pts</li>
+                        <li><strong>The Pain Train Key Performers:</strong> C. Ward (QWRT): 24.10 pts || M. Golden (WR): 21.40 pts || E. McPherson (K): 19.00 pts || P. Mahomes (QB): 15.35 pts || J. Croskey-Merritt (RB): 13.40 pts</li>
+                        <li><strong>Marr Burrow Key/Lowest:</strong> C. Williams (QB): 22.10 pts || Z. Flowers (WR): 14.80 pts || C. Santos (K): 14.00 pts || S. Barkley (RB): 5.10 pts || Empty Slot (D): 0.00 pts || B. Young (BN): 38.30 pts</li>
                     </ul>
 
-                    <p>Newly acquired franchise quarterback Jayden Daniels lasted just long enough in his Danger Cats debut to post -0.60 points before exiting, while Travis Hunter chipped in a modest 3.00—yet Kirk Cousins (27.50), Carnell Tate (25.70), Jahmyr Gibbs (18.50), Christian Watson (17.30), and the Seahawks defense (17.00) turned it into a runaway. Across the field, 8-5 Josh Almighty got 28.85 from Josh Allen and 20.80 from Tyler Allgeier, but was buried under a bye-week avalanche—leaving Derrick Henry (0.00 Bye), Deebo Samuel Sr. (0.00 Out), and Roquan Smith (0.00 Bye) in the lineup while the Browns defense (20.00) collected dust on the bench.</p>
+                    <p>This single upset carried double-barreled seeding consequences: for <strong>The Pain Train (7-7-0, 1,799.80 PF)</strong>, the win clinched the <strong>#7 playoff seed</strong> outright, allowing them to escape the #8 slot and avoid #1 league champion White Bronco in Round 1. Meanwhile, for <strong>Marr Burrow Smokes (10-4-0, 1,766.90 PF)</strong>, the loss officially killed their longshot bid to overtake Whopper Wentzday and locked Marr Burrow into the <strong>#3 seed</strong> against the high-powered #6 Danger Cats!</p>
 
-                    <h3>White Bronco 131.65, Three Dots an a Dash 77.10</h3>
+                    <h3>Whopper Wentzday 208.10, RUN CMC 150.30 <em>(THE BURGER KING SLAMS THE DOOR!)</em></h3>
                     
-                    <p>League-leading White Bronco didn't even need Dak Prescott (7.75) or Javonte Williams (4.60) to break a sweat in Week 13, riding a 37.40-point homecoming explosion from Brock Purdy to flatten tanking Three Dots an a Dash 131.65 to 77.10 and improve to an untouchable 11-2-0!</p>
+                    <p>With Marr Burrow Smokes breathing down its neck in the standings entering the final Sunday, Whopper Wentzday left zero doubt about who owns the West! Already armed with a massive Points For tiebreaker cushion, the Burger King slammed the door shut in nuclear fashion—erupting for <strong>208.10 points</strong> against RUN CMC (150.30) to finish 11-3-0 with a league-best <strong>2,148.90 Points For</strong> and claim the West crown and the <strong>#2 overall seed</strong>!</p>
                     
                     <ul>
-                        <li><strong>White Bronco Key/Lowest:</strong> B. Purdy (QWRT): 37.40 pts || C. Lamb (WR): 16.90 pts || D. London (WR): 14.80 pts || D. Smith (WR): 13.00 pts || B. Nix (BN): 30.00 pts || J. Chinn (D - Bye): 0.00 pts</li>
-                        <li><strong>Three Dots Key/Lowest:</strong> J. McCarthy (QB): 17.40 pts || K. Concepcion Jr. (WR): 15.40 pts || T. Etienne Jr. (RB): 12.40 pts || M. Penix Jr. (QWRT): -1.00 pts || Empty Slot (D): 0.00 pts</li>
+                        <li><strong>Whopper Key Performers:</strong> S. Darnold (QB): 40.70 pts || J. Smith-Njigba (WR): 36.10 pts || J. Goff (QWRT): 31.70 pts || J. Williams (WR): 25.50 pts || Vikings DEF: 16.00 pts || S. Rattler (BN): 33.15 pts</li>
+                        <li><strong>RUN CMC Key Performers:</strong> J. Cook III (RB): 23.70 pts || J. Sanders (K): 23.00 pts || Bengals DEF: 20.00 pts || G. Smith (QWRT): 16.15 pts || K. Shakir (WR): 13.30 pts || L. Burden III (WR): 13.10 pts</li>
                     </ul>
 
-                    <p>With CeeDee Lamb (16.90), Drake London (14.80), DeVonta Smith (13.00), and Blake Corum (11.00) providing steady support behind Purdy's 37.40-point fireworks—and backup Bo Nix dropping 30.00 on the bench just to twist the knife into Clench Tuxedos's Friday night group-chat predictions—White Bronco cruised even while leaving bye-week safety J. Chinn (0.00) in the lineup. Meanwhile, 3-10 TDnD continued its masterclass in shameless 2027 draft-pick hoarding, fielding an empty defensive slot (0.00), watching Michael Penix Jr. score -1.00, and keeping Jalen Hurts, Justin Herbert, and A.J. Brown tucked safely on the bench.</p>
+                    <p>Even with Trey McBride and Brandon Aubrey on bye—and backup Spencer Rattler casually tossing 33.15 points on the bench—Sam Darnold (40.70), Jaxon Smith-Njigba (36.10), Jared Goff (31.70), and Jameson Williams (25.50) overwhelmed RUN CMC's highest scoring week in over a month. Because The Pain Train won simultaneously, former back-to-back league champion RUN CMC (6-8-0) remained locked into the <strong>#8 seed</strong>—setting up a heavyweight Round 1 clash with #1 White Bronco.</p>
 
-                    <h3>Clench Tuxedos 128.80, Steeltown Junkies 60.20</h3>
+                    <h3>Josh Almighty 152.35, Three Dots an a Dash 137.80 <em>(GOLDIE HAWN'S GHOST HELD AT BAY!)</em></h3>
                     
-                    <p>Miracles do happen: after getting roasted on the front page of the Gazette, the anonymous Bi-Managers at Clench Tuxedos actually coordinated their thumbs before kickoff—swapping out bye-week safety Malaki Starks, adding the Packers defense on Saturday morning (18.00 pts!), and benching Chase Brown (6.30) for Kenneth Walker III (16.00) as they obliterated the namesake of <em>The Steeltown Junkies East</em>, 128.80 to 60.20!</p>
+                    <p>For a manager still carrying a 33-year-old karmic debt from 1993 for forgetting to feed pet goldfish <strong>Goldie Hawn</strong>—a curse that resurfaced earlier this season right after trading for Emeka Egbuka—Josh Almighty sure looked blessed in Week 14! Josh Allen delivered a superhero <strong>44.70-point</strong> performance in Buffalo's 40-37 thriller over Green Bay, carrying Josh Almighty past Three Dots an a Dash, 152.35 to 137.80, to lock up the #2 seed in the East and the <strong>#4 overall seed</strong> (9-5-0, 1,962.85 PF)!</p>
                     
                     <ul>
-                        <li><strong>Clench Tuxedos Key/Lowest:</strong> J. Love (QB): 31.20 pts || Packers DEF: 18.00 pts || K. Walker III (RB): 16.00 pts || C. Stroud (QWRT): 15.20 pts || K. Williams (RB): 1.50 pts || N. Collins (WR): 1.50 pts</li>
-                        <li><strong>Steeltown Key/Lowest:</strong> J. Mason (RB): 11.50 pts || K. McCord (QB): 10.40 pts || Steelers DEF: 9.00 pts || H. Butker (K): 0.00 pts || G. Bernard (WR): 0.30 pts || Buccaneers DEF (BN): 14.00 pts</li>
+                        <li><strong>Josh Almighty Key Performers:</strong> J. Allen (QB): 44.70 pts || J. Taylor (RB): 19.50 pts || K. Fairbairn (K): 17.00 pts || I. Likely (TE): 13.60 pts || D. Moore (WR): 12.00 pts || J. Brissett (BN): 29.55 pts</li>
+                        <li><strong>Three Dots Key Performers:</strong> J. Herbert (QWRT): 38.30 pts || Jaguars DEF: 13.00 pts || T. Etienne Jr. (RB): 11.90 pts || S. Styles (D): 11.30 pts || H. Fannin Jr. (TE): 10.50 pts</li>
                     </ul>
 
-                    <p>Jordan Love erupted for 31.20 points to bail out duds from Kyren Williams (1.50), Nico Collins (1.50), and Malik Nabers (3.70), pushing 7-6-0 Clench Tuxedos back over .500 with the second-highest Points For in the entire league (1,858.30 PF). Across the field, the defending Sunday Soap Opera champions had their title defense officially put on life support: 4-9-0 Steeltown Junkies posted a radioactive 60.20 points—with Drake Maye and Puka Nacua still sidelined, Harrison Butker contributing 0.00, and Kyle McCord (10.40) and K. Black (3.10) combining for 13.50 total quarterback points while the Buccaneers defense (14.00) watched from the bench.</p>
+                    <p>With Jonathan Taylor (19.50) and Ka'imi Fairbairn (17.00) backing up Allen's fireworks, Josh Almighty secured home-field advantage for a Quarterfinal grudge match against #5 Clench Tuxedos. Meanwhile, Three Dots an a Dash—after spending Week 13 keeping Justin Herbert locked in witness protection on the bench while starting Michael Penix Jr. (-1.00) and an empty defensive slot—suddenly remembered how to set a 12-man lineup behind Herbert's 38.30 points, finishing 3-11-0 (#10 overall) as the lone former Toilet Bowl champion in this year's consolation field.</p>
+
+                    <h3>Kyler Duty 128.20, Autobots 72.05 <em>(TOILET BOWL SEEDING SHUFFLE!)</em></h3>
+                    
+                    <p>In the battle of the basement, Kyler Duty rode massive explosions from Chuba Hubbard (37.50) and Baker Mayfield (33.30) to crush the Autobots, 128.20 to 72.05—creating a three-way tie at 3-11-0 at the bottom of the league and shoving the Autobots into 12th place overall!</p>
+                    
+                    <ul>
+                        <li><strong>Kyler Duty Key/Lowest:</strong> C. Hubbard (RB): 37.50 pts || B. Mayfield (QB): 33.30 pts || T. Kelce (TE): 16.00 pts || L. McConkey (WR): 12.00 pts || Q. Judkins (RB - Out): 0.00 pts || G. Pickens (WR - Bye): 0.00 pts</li>
+                        <li><strong>Autobots Key/Lowest:</strong> S. Sanders (QB): 19.05 pts || Z. Charbonnet (QWRT): 14.90 pts || O. Hampton (RB): 11.90 pts || Empty Slot (WR): 0.00 pts || D. Waller (TE - Out): 0.00 pts || Cowboys DEF (Bye): 0.00 pts</li>
+                    </ul>
+
+                    <p>One week after finally fixing their season-long Superflex malpractice to unleash second-year QB Shedeur Sanders and stun RUN CMC, the Autobots fell right back asleep at the wheel in Week 14—leaving an empty wide receiver slot, bye-week Cowboys DEF (0.00), and inactive Darren Waller (0.00) in the lineup. That 72.05-point nap dropped the Autobots to #12 overall (1,460.95 PF), setting up a Toilet Bowl Semifinal clash against #9 Steeltown Junkies while #11 Kyler Duty draws former Toilet Bowl champion #10 Three Dots an a Dash.</p>
                 </section>
 
-                <!-- FRONT OFFICE & WAIVER WIRE -->
+                <!-- PLAYOFF LANDSCAPE & QUARTERFINAL PREVIEWS -->
                 <section>
-                    <h2>FRONT OFFICE WIRE: TUESDAY MORNING WAIVER DROPS & BYE-WEEK BLUNDERS</h2>
-                    <div class="leak-box">
-                        <h2>📋 GAZETTE TRANSACTION & LINEUP AUDIT</h2>
-                        <p>With the fantasy regular season hurtling toward its climax, front-office discipline separated the contenders from the sleepwalkers in Week 13:</p>
-                        <div class="leak-quote">
-                            "Leaving 20+ points of bye-week zeros in a December seeding battle is the fantasy equivalent of showing up to a gunfight with your shoes tied together." — <em>Barry Lee Competent</em>
+                    <h2>THE 2026 PLAYOFF LANDSCAPE & WEEK 15 QUARTERFINAL PREVIEWS</h2>
+
+                    <div class="playoff-landscape-box">
+                        <h3 style="margin-top: 0; text-align: center; text-transform: uppercase; border-bottom: 2px solid var(--border-color); padding-bottom: 6px;">🗺️ THE COMPLETE CHAMPIONSHIP BRACKET LANDSCAPE</h3>
+                        <p>Forget divisional boundaries—the eight-team Championship Bracket is seeded 1 through 8, and the statistical divide across the field sets up four wildly contrasting Quarterfinal battles:</p>
+                        <div class="seed-grid">
+                            <div class="seed-card">
+                                <div class="seed-card-header"><span>#1 White Bronco (12-2)</span> <span>2,053.00 PF</span></div>
+                                2026 League Champion & East #1. Balanced juggernaut entering Round 1 with Prescott, Lamb, and Williams fresh off their Week 14 bye.
+                            </div>
+                            <div class="seed-card">
+                                <div class="seed-card-header"><span>#2 Whopper Wentzday (11-3)</span> <span>2,148.90 PF</span></div>
+                                West Champion & #1 scoring offense in the league (153.5 PPG). Just dropped 208.10 without Trey McBride.
+                            </div>
+                            <div class="seed-card">
+                                <div class="seed-card-header"><span>#3 Marr Burrow Smokes (10-4)</span> <span>1,766.90 PF</span></div>
+                                West #2. Pulled off smoke-and-mirrors miracles all year to reach 10 wins, but enters Round 1 as an 18.5-point underdog to #6 Danger Cats.
+                            </div>
+                            <div class="seed-card">
+                                <div class="seed-card-header"><span>#4 Josh Almighty (9-5)</span> <span>1,962.85 PF</span></div>
+                                East #2. Powered by Josh Allen's 44.70-point ceiling, but haunted by Goldie Hawn's 1993 karma and facing a Clench squad with higher PF.
+                            </div>
+                            <div class="seed-card">
+                                <div class="seed-card-header"><span>#5 Clench Tuxedos (8-6)</span> <span>2,000.30 PF</span></div>
+                                East #3. The anonymous Bi-Managers own the league's third 2,000-point offense and enter Quarterfinal #2 as a road favorite (143.16 to 138.97).
+                            </div>
+                            <div class="seed-card">
+                                <div class="seed-card-header"><span>#6 Danger Cats (8-6)</span> <span>1,842.20 PF</span></div>
+                                East #4. Highest Week 15 projection in the entire league (152.67 pts) and primed for a classic 6-over-3 upset—if they set a legal lineup.
+                            </div>
+                            <div class="seed-card">
+                                <div class="seed-card-header"><span>#7 The Pain Train (7-7)</span> <span>1,799.80 PF</span></div>
+                                West #3. Escaped the #8 seed with a clutch Week 14 upset over Marr Burrow, earning a Round 1 shot at 2,148-point Whopper Wentzday.
+                            </div>
+                            <div class="seed-card">
+                                <div class="seed-card-header"><span>#8 RUN CMC (6-8)</span> <span>1,732.60 PF</span></div>
+                                West #4. Former back-to-back league champions who just dropped 150.30 in Week 14 and project 137.88 against #1 White Bronco.
+                            </div>
                         </div>
-                        <ul>
-                            <li><strong>Saturday Savvy (Dec 06):</strong> Both <strong>Clench Tuxedos</strong> (+ADD Packers DEF / -DROP Giants DEF for 18.00 pts) and <strong>Kyler Duty</strong> (+ADD Bears DEF / -DROP Ravens DEF for 20.00 pts) executed crisp Saturday morning defensive pivots—though only the Tuxedos actually turned theirs into a win.</li>
-                            <li><strong>Tuesday Dawn Patrol (Dec 08, 5:00 AM):</strong> Fresh off stealing a share of first place in the West, <strong>Marr Burrow Smokes</strong> wasted zero time trimming the fat—dropping linebacker C. Schwesinger (3.00 pts) on the waiver wire at 5:00 a.m. Tuesday morning.</li>
-                            <li><strong>The Bye-Week Hall of Shame:</strong> Four different managers left active bye-week zeros in their Week 13 starting lineups—costing <strong>RUN CMC</strong> (Braelon Allen & Jason Sanders) the #3 seed in the West, while <strong>White Bronco</strong> (J. Chinn), <strong>Danger Cats</strong> (J. Sherwood), and <strong>Josh Almighty</strong> (Derrick Henry & Roquan Smith) all rolled the dice with inactive starters.</li>
-                        </ul>
+                        <p style="margin-bottom: 0; font-size: 0.88rem;"><strong>Path to the Finals Watch:</strong> Notice the seeding quirk in the Quarterfinals—both lower seeds in the middle of the bracket (<strong>#5 Clench Tuxedos</strong> at 143.16 proj and <strong>#6 Danger Cats</strong> at 152.67 proj) enter Week 15 projected to <em>win</em> on the road! Meanwhile, the winner of #1 White Bronco vs. #8 RUN CMC awaits the #4/#5 East heavyweight survivor in the Semifinals.</p>
                     </div>
-                </section>
-
-                <!-- WEEK 14 PREVIEWS -->
-                <section>
-                    <h2>WEEK 14 MATCHUP PREVIEWS</h2>
 
                     <div class="prediction-record">
-                        🎯 Gazette Odds Tracking Record: 41 - 19 (4-2 in Week 13!)
+                        🎯 Gazette Regular Season Final Prediction Record: 45 - 21 (4-2 in Week 14!)
                     </div>
 
-                    <h3>RUN CMC (6-7) vs. Whopper Wentzday (10-3)</h3>
-                    <p><em>Projection: RUN CMC 111.62 (31%), Whopper Wentzday 132.99 (69%)</em><br>
-                    <strong>Gazette Pick: Whopper Wentzday 🔮</strong><br>
-                    Our Week 14 Marquee Matchup of the Week, brought to you by <em>Padre Murphy's Drive-Thru Exorcism & Bye-Week Lineup Checkup Clinic</em>! Both Western heavyweights enter angry after humiliating Week 13 upsets: Whopper Wentzday (10-3) needs a bounce-back win to keep pace with Marr Burrow Smokes atop the West, while RUN CMC (6-7) sits safely inside the playoff bracket at #4 in the West (three games clear of 3-10 Autobots) but desperately wants to climb out of the #8 overall seed and avoid a first-round clash with juggernaut White Bronco. Whopper currently has Trey McBride and Brandon Aubrey sitting in starting slots on a Week 14 bye, whereas RUN CMC has Brock Bowers (12.32 proj) and Geno Smith (17.79 proj) parked on the bench behind Mason Rudolph. Even after both managers clean up their rosters, Bijan Robinson, Bucky Irving, Jaxon Smith-Njigba, and Jared Goff give the Burger King too much firepower.</p>
+                    <h3>QUARTERFINAL #1: #1 White Bronco (12-2) vs. #8 RUN CMC (6-8)</h3>
+                    <p><em>Week 15 Projection: White Bronco 143.81 vs. RUN CMC 137.88</em><br>
+                    <strong>Gazette Pick: #1 White Bronco 🔮</strong><br>
+                    Our Week 15 Championship Marquee Matchup of the Week, presented by <em>Uncle Mel's Playoff Bye-Week Detox & Championship Banner Polish</em>! RUN CMC (6-8) carries back-to-back championship pedigree in its DNA and proved in Week 14 that they aren't going down quietly, firing off 150.30 points behind James Cook III and Geno Smith, while their 137.88 projection makes this the tightest #1 vs. #8 clash in recent Soap Opera memory. Unfortunately for RUN CMC, newly crowned League Champion White Bronco (12-2) welcomes back Dak Prescott, CeeDee Lamb, and Javonte Williams off their Week 14 bye to join Brock Purdy, Drake London, and Chris Olave. The #1 seed survives an early scare and advances to the Semifinals.</p>
 
-                    <h3>Marr Burrow Smokes (10-3) vs. The Pain Train (6-7)</h3>
-                    <p><em>Projection: Marr Burrow Smokes 129.90 (54%), The Pain Train 126.29 (46%)</em><br>
-                    <strong>Gazette Pick: The Pain Train 🔮</strong><br>
-                    Massive West showdown with division-title and playoff-seeding stakes on both sidelines! Marr Burrow Smokes (10-3) finally put Saquon Barkley back in the starting lineup alongside Caleb Williams (22.79 proj, questionable) and Joe Burrow (22.10 proj)—though Breece Hall (10.28 proj) is still sitting on the bench and their second defensive slot is currently empty after Tuesday morning's drop. Across the field, 6-7 The Pain Train holds the #3 seed in the West over RUN CMC on the Points For tiebreaker and boasts Patrick Mahomes (21.54 proj), Cam Ward (19.26 proj), Justin Jefferson (15.36 proj), and D'Andre Swift (15.12 proj), with Ashton Jeanty (12.37 proj) waiting on the bench. Every smoke-and-mirrors magic trick runs out eventually—the Train pulls off the statement upset!</p>
+                    <h3>QUARTERFINAL #2: #4 Josh Almighty (9-5) vs. #5 Clench Tuxedos (8-6)</h3>
+                    <p><em>Week 15 Projection: Josh Almighty 138.97 vs. Clench Tuxedos 143.16</em><br>
+                    <strong>Gazette Pick: #5 Clench Tuxedos 🔮</strong><br>
+                    Pure East Division fireworks! Both clubs broke 140 points in Week 14, and Clench Tuxedos (8-6, 2,000.30 PF) actually outscored #4 Josh Almighty (9-5, 1,962.85 PF) over the 14-week regular season despite finishing one game behind in the standings. Josh Allen (coming off a 44.70-point explosion), Jonathan Taylor, and Derrick Henry give Almighty terrifying single-game upside, but Goldie Hawn's 1993 goldfish karma always seems to collect in December—and the anonymous Bi-Managers at Clench Tuxedos have Jordan Love (38.10 in Week 14), C.J. Stroud, Amon-Ra St. Brown, Nico Collins, and Kenneth Walker III firing on all cylinders. Give us the 5-over-4 road upset in a barnburner!</p>
 
-                    <h3>Danger Cats (8-5) vs. Clench Tuxedos (7-6)</h3>
-                    <p><em>Projection: Danger Cats 142.59 (55%), Clench Tuxedos 137.43 (45%)</em><br>
-                    <strong>Gazette Pick: Clench Tuxedos 🔮</strong><br>
-                    Heavyweight East seeding war! Tied with Josh Almighty at 8-5, the Danger Cats actually project <strong>eleven whole active starters</strong> for once—led by questionable stars Jayden Daniels (20.85 proj) and Jahmyr Gibbs (20.02 proj) alongside Kirk Cousins (17.17 proj). Meanwhile, the anonymous Bi-Managers at 7-6 Clench Tuxedos boast the #2 offense in the entire league (1,858.30 PF) and roll out Jordan Love (19.98 proj), C.J. Stroud (21.53 proj), Kenneth Walker III (17.80 proj), and Amon-Ra St. Brown (14.88 proj)—assuming they swap questionable Kyren Williams (7.21 proj) for Chase Brown (7.34 proj) on the bench. Expect a 280-point shootout where the Tuxedos finally cash in their elite Points For.</p>
+                    <h3>QUARTERFINAL #3: #3 Marr Burrow Smokes (10-4) vs. #6 Danger Cats (8-6)</h3>
+                    <p><em>Week 15 Projection: Marr Burrow Smokes 134.17 vs. Danger Cats 152.67</em><br>
+                    <strong>Gazette Pick: #6 Danger Cats 🔮</strong><br>
+                    The #6 Danger Cats enter the postseason sporting the highest Week 15 projection in the entire league (152.67 points)—18.50 points ahead of #3 Marr Burrow Smokes (134.17)! Provided the Danger Cats actually remember to start a full eleven-man lineup (and don't leave a 33-point quarterback on the bench again), Jayden Daniels, Jahmyr Gibbs, Josh Jacobs, Carnell Tate, and the Seahawks defense hold an overwhelming firepower advantage over a Marr Burrow Smokes roster whose 10-4 campaign was built on smoke, mirrors, and opponent meltdowns. The Cats pull the 6-over-3 upset.</p>
 
-                    <h3>Josh Almighty (8-5) vs. Three Dots an a Dash (3-10)</h3>
-                    <p><em>Projection: Josh Almighty 128.76 (91%), Three Dots an a Dash 82.39 (9%)</em><br>
-                    <strong>Gazette Pick: Josh Almighty 🔮</strong><br>
-                    Rejoice, Josh Almighty fans—the bye-week plague is officially over! Jonathan Taylor, Derrick Henry, Garrett Wilson, and Roquan Smith all return to join Josh Allen (20.68 proj) and Trevor Lawrence (18.95 proj) just in time for a get-right feast against 3-10 Three Dots an a Dash, who currently have injured Michael Penix Jr. (0.00 proj) in Superflex, an empty defensive slot, and Jalen Hurts and A.J. Brown sidelined on the bench. Almighty cruises to 9-5.</p>
+                    <h3>QUARTERFINAL #4: #2 Whopper Wentzday (11-3) vs. #7 The Pain Train (7-7)</h3>
+                    <p><em>Week 15 Projection: Whopper Wentzday 145.72 vs. The Pain Train 138.52</em><br>
+                    <strong>Gazette Pick: #2 Whopper Wentzday 🔮</strong><br>
+                    Full credit to #7 The Pain Train (7-7) for derailing Marr Burrow Smokes in Week 14 behind second-year Superflex cheat code Cam Ward (24.10) and Matthew Golden (21.40) to earn their playoff ticket—but their reward is a date with a #2 Whopper Wentzday juggernaut that just hung 208.10 points on the scoreboard and now adds Trey McBride and Brandon Aubrey back from bye! With Sam Darnold, Jared Goff, Bijan Robinson, Bucky Irving, and Jaxon Smith-Njigba leading the league's #1 offense (2,148.90 PF), the Burger King rolls into the Semifinals.</p>
+                </section>
 
-                    <h3>White Bronco (11-2) vs. Steeltown Junkies (4-9)</h3>
-                    <p><em>Projection: White Bronco 124.73 (94%), Steeltown Junkies 74.72 (6%)</em><br>
-                    <strong>Gazette Pick: White Bronco 🔮</strong><br>
-                    Even with White Bronco's entire Dallas Cowboys core—Dak Prescott, CeeDee Lamb, and Javonte Williams—on a Week 14 bye, the #1 seed in the league barely flinches because Brock Purdy (20.73 proj) and Bo Nix (16.77 proj, fresh off a 30-burger) step right in alongside DeVonta Smith, Drake London, and Chris Olave. Facing a 4-9 defending champion Steeltown Junkies roster still missing Drake Maye and Puka Nacua after last week's 60-point faceplant, Bronco coasts to 12-2.</p>
+                <!-- TOILET BOWL BRACKET & PREVIEWS -->
+                <section class="toilet-bowl-section">
+                    <h2>🚽 OFFICIAL 2026 TOILET BOWL BRACKET: BATTLE FOR THE #1 PICK</h2>
+                    <p>Because the league tracks the consolation bracket manually, the Gazette has drafted the official 2026 Toilet Bowl Playoff Bracket! Four non-playoff franchises enter the porcelain crucible in Week 15 with the ultimate rebuilding prize on the line: <strong>the #1 Overall Draft Pick in 2027</strong>. Notably, <strong>Three Dots an a Dash (#10)</strong> enters as the <em>only</em> franchise among these four to have previously captured the Toilet Bowl crown—and after suddenly waking up from a season-long hibernation to drop 137.80 points in Week 14, they look primed to defend their porcelain pedigree!</p>
 
-                    <h3>Kyler Duty (2-11) vs. Autobots (3-10)</h3>
-                    <p><em>Projection: Kyler Duty 111.24 (67%), Autobots 95.56 (33%)</em><br>
-                    <strong>Gazette Pick: Kyler Duty 🔮</strong><br>
-                    The #1 Overall Draft Pick Toilet Bowl! After the Autobots shocked RUN CMC to climb to 3-10, Kyler Duty (2-11) now holds the inside track on the #1 pick—unless they accidentally win here! Kyler Duty currently has George Pickens on a Week 14 bye in the starting lineup (0.00 proj), while the Autobots have TWO bye-week starters locked in (Ryan Flournoy and Cowboys DEF, both 0.00 proj) and rookie QB Fernando Mendoza (19.81 proj) sitting on the bench. Baker Mayfield, Chuba Hubbard, and the Bears DEF drag Kyler Duty to an unwanted victory.</p>
+                    <!-- Visual HTML Bracket -->
+                    <div class="bracket-wrapper">
+                        <!-- Round 1: Semifinals -->
+                        <div class="bracket-round">
+                            <div class="bracket-round-title">Week 15: Toilet Bowl Semifinals</div>
+                            
+                            <!-- Semifinal A -->
+                            <div class="bracket-matchup">
+                                <div class="bracket-matchup-label">
+                                    <span>Toilet Bowl Semifinal A</span>
+                                    <span>Winner Advances</span>
+                                </div>
+                                <div class="bracket-team">
+                                    <span><span class="bracket-seed">#9</span>Steeltown Junkies</span>
+                                    <span class="bracket-record">4-10-0 (1468.15 PF)</span>
+                                </div>
+                                <div class="bracket-team">
+                                    <span><span class="bracket-seed">#12</span>Autobots</span>
+                                    <span class="bracket-record">3-11-0 (1460.95 PF)</span>
+                                </div>
+                            </div>
+
+                            <!-- Semifinal B -->
+                            <div class="bracket-matchup">
+                                <div class="bracket-matchup-label">
+                                    <span>Toilet Bowl Semifinal B</span>
+                                    <span>Winner Advances</span>
+                                </div>
+                                <div class="bracket-team">
+                                    <span><span class="bracket-seed">#10</span>Three Dots an a Dash <span class="former-champ-badge">Past Champ</span></span>
+                                    <span class="bracket-record">3-11-0 (1593.10 PF)</span>
+                                </div>
+                                <div class="bracket-team">
+                                    <span><span class="bracket-seed">#11</span>Kyler Duty</span>
+                                    <span class="bracket-record">3-11-0 (1524.65 PF)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bracket-connector">
+                            <span>➔</span>
+                        </div>
+
+                        <!-- Round 2: Toilet Bowl Final -->
+                        <div class="bracket-round">
+                            <div class="bracket-round-title">Week 16: Toilet Bowl Final</div>
+                            <div class="bracket-matchup">
+                                <div class="bracket-matchup-label">
+                                    <span>2026 Toilet Bowl Championship</span>
+                                    <span>2027 Draft Lottery</span>
+                                </div>
+                                <div class="bracket-team">
+                                    <span>Winner of Semifinal A</span>
+                                    <span class="bracket-record">TBD</span>
+                                </div>
+                                <div class="bracket-team">
+                                    <span>Winner of Semifinal B</span>
+                                    <span class="bracket-record">TBD</span>
+                                </div>
+                            </div>
+                            <div class="prize-banner">
+                                🏆 Champion Wins #1 Overall Pick in 2027 🏆
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3>TOILET BOWL SEMIFINAL A: #9 Steeltown Junkies (4-10) vs. #12 Autobots (3-11)</h3>
+                    <p><strong>Gazette Pick: #9 Steeltown Junkies 🔮</strong><br>
+                    Just one year after hoisting the championship trophy, outgoing champion Steeltown Junkies (4-10-0) begins its quest for the #1 overall draft pick against a #12 Autobots squad (3-11-0) that just posted 72.05 points with an empty WR slot and a bye-week defense. Even with Drake Maye, Puka Nacua, and David Montgomery stuck in the trainer's room, Steeltown's 108.45-point showing against White Bronco proves they actually remember how to submit a legal lineup. Steeltown advances to the Toilet Bowl Final.</p>
+
+                    <h3>TOILET BOWL SEMIFINAL B: #10 Three Dots an a Dash (3-11) vs. #11 Kyler Duty (3-11)</h3>
+                    <p style="margin-bottom: 0;"><strong>Gazette Pick: #10 Three Dots an a Dash 🔮</strong><br>
+                    Heavyweight consolation clash! Kyler Duty (3-11-0) enters hot off a 128.20-point win behind Chuba Hubbard (37.50) and Baker Mayfield (33.30), but Three Dots an a Dash (3-11-0, 1,593.10 PF) holds the highest Points For among all four Toilet Bowl teams, just erupted for 137.80 points after finally letting Justin Herbert (38.30) out of the witness protection program, and brings unmatched experience as the <strong>only former Toilet Bowl champion in the field</strong>. The former Toilet Bowl champs advance to play for the #1 overall pick!</p>
                 </section>
             </div>
 
-            <!-- Right Column: Standings & Science Room Box -->
+            <!-- Right Column: Final Standings & Science Room Box -->
             <div>
                 <div class="standings-box">
-                    <h3>The Steeltown Junkies East</h3>
+                    <h3>The Steeltown Junkies East<br><span style="font-size: 0.72rem; font-weight: normal; color: #4a3f33;">FINAL REGULAR SEASON STANDINGS</span></h3>
                     <ul class="standings-list">
-                        <li><span>1. White Bronco</span> <strong>11-2-0 (1925.45 PF)</strong></li>
-                        <li><span>4. Josh Almighty</span> <strong>8-5-0 (1810.50 PF)</strong></li>
-                        <li><span>5. Danger Cats</span> <strong>8-5-0 (1715.45 PF)</strong></li>
-                        <li><span>6. Clench Tuxedos</span> <strong>7-6-0 (1858.30 PF)</strong></li>
+                        <li><span>1. White Bronco 🏆</span> <strong>12-2-0 (2053.00 PF)</strong></li>
+                        <li><span>4. Josh Almighty</span> <strong>9-5-0 (1962.85 PF)</strong></li>
+                        <li><span>5. Clench Tuxedos</span> <strong>8-6-0 (2000.30 PF)</strong></li>
+                        <li><span>6. Danger Cats</span> <strong>8-6-0 (1842.20 PF)</strong></li>
                     </ul>
                     <div class="cutoff">--- TOILET BOWL BOUND ---</div>
                     <ul class="standings-list">
-                        <li><span>9. Steeltown Junkies</span> <strong>4-9-0 (1359.70 PF)</strong></li>
-                        <li><span>10. Three Dots an a Dash</span> <strong>3-10-0 (1455.30 PF)</strong></li>
+                        <li><span>9. Steeltown Junkies</span> <strong>4-10-0 (1468.15 PF)</strong></li>
+                        <li><span>10. Three Dots an a Dash</span> <strong>3-11-0 (1593.10 PF)</strong></li>
                     </ul>
                 </div>
 
                 <div class="standings-box">
-                    <h3>Whopper Wentzday West</h3>
+                    <h3>Whopper Wentzday West<br><span style="font-size: 0.72rem; font-weight: normal; color: #4a3f33;">FINAL REGULAR SEASON STANDINGS</span></h3>
                     <ul class="standings-list">
-                        <li><span>2. Whopper Wentzday</span> <strong>10-3-0 (1940.80 PF)</strong></li>
-                        <li><span>3. Marr Burrow Smokes</span> <strong>10-3-0 (1665.65 PF)</strong></li>
-                        <li><span>7. The Pain Train</span> <strong>6-7-0 (1658.30 PF)</strong></li>
-                        <li><span>8. RUN CMC</span> <strong>6-7-0 (1582.30 PF)</strong></li>
+                        <li><span>2. Whopper Wentzday</span> <strong>11-3-0 (2148.90 PF)</strong></li>
+                        <li><span>3. Marr Burrow Smokes</span> <strong>10-4-0 (1766.90 PF)</strong></li>
+                        <li><span>7. The Pain Train</span> <strong>7-7-0 (1799.80 PF)</strong></li>
+                        <li><span>8. RUN CMC</span> <strong>6-8-0 (1732.60 PF)</strong></li>
                     </ul>
                     <div class="cutoff">--- TOILET BOWL BOUND ---</div>
                     <ul class="standings-list">
-                        <li><span>11. Autobots</span> <strong>3-10-0 (1388.90 PF)</strong></li>
-                        <li><span>12. Kyler Duty</span> <strong>2-11-0 (1396.45 PF)</strong></li>
+                        <li><span>11. Kyler Duty</span> <strong>3-11-0 (1524.65 PF)</strong></li>
+                        <li><span>12. Autobots</span> <strong>3-11-0 (1460.95 PF)</strong></li>
                     </ul>
                 </div>
 
                 <div class="roast-box">
                     <h3>🔬 PAULINE JOHNSON SCIENCE ROOM LAB REPORT</h3>
-                    <p><strong>The Western Conference Anomaly & Playoff Seeding</strong></p>
-                    <p>Lead scientist John Whitlock and his team in The Pauline Johnson Science Room have spent 48 hours running quantum simulations on <em>Whopper Wentzday West</em>—and the math still refuses to compute:</p>
+                    <p><strong>Postseason Seeding & Bench-Point Forensics</strong></p>
+                    <p>Lead scientist John Whitlock and his team in The Pauline Johnson Science Room audited all 14 weeks of data to uncover the numbers defining the 2026 postseason:</p>
                     <ul>
-                        <li><strong>The 275-Point Mirage:</strong> Whopper Wentzday (1,940.80 PF) and Marr Burrow Smokes (1,665.65 PF) hold identical <strong>10-3-0</strong> records atop the West despite a 275.15-point gap in total scoring.</li>
-                        <li><strong>The 6-7 Seeding Shuffle:</strong> With top-four teams in each division advancing (leaving RUN CMC safely three games ahead of the Toilet Bowl cutoff), RUN CMC's Week 13 loss to the Autobots dropped them to <strong>6-7-0</strong> (#8 overall) and handed the West's #3 seed to <strong>The Pain Train</strong> (6-7-0) on the Points For tiebreaker (1,658.30 to 1,582.30)—setting up a potential #8 vs. #1 first-round playoff showdown with White Bronco.</li>
-                        <li><strong>The East Juggernaut:</strong> Meanwhile, 6th-place <strong>Clench Tuxedos</strong> (7-6-0, 1,858.30 PF) has outscored every single team in the league except White Bronco and Whopper Wentzday—yet still sits 4th in its own division.</li>
+                        <li><strong>The 382-Point Reality Check:</strong> Even when Marr Burrow Smokes matched Whopper Wentzday at 10-3-0 after Week 13, Whopper's 382.00-point total advantage (2,148.90 to 1,766.90 PF) gave the Burger King an insurmountable tiebreaker cushion in the West.</li>
+                        <li><strong>The 31.40-Point Seed Flip:</strong> Danger Cats lost to Clench Tuxedos by 15.25 points in Week 14 while leaving Anthony Richardson Sr. (33.60) on the bench behind Kirk Cousins (2.20)—a blunder that cost them the #5 seed.</li>
+                        <li><strong>The 3-11 Logjam:</strong> Three teams finished tied at 3-11-0, leaving Points For to sort the Toilet Bowl seeds: Three Dots (#10, 1,593.10), Kyler Duty (#11, 1,524.65), and Autobots (#12, 1,460.95).</li>
                     </ul>
-                    <p style="margin-bottom:0;"><em>Lab Conclusion: Burn your analytics spreadsheets and pray to the fantasy gods.</em></p>
+                    <p style="margin-bottom:0;"><em>Lab Conclusion: Set your lineups—neither Goldie Hawn nor the fantasy gods grant mercy in December.</em></p>
                 </div>
             </div>
 
